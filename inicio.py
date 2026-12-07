@@ -62,7 +62,7 @@ def abrir_soit():
     while True:
         try:
             wd.find_element(By.XPATH, '//*[@id="id_user"]').send_keys("tlo_asalvador")
-            wd.find_element(By.XPATH, '//*[@id="id_passwd"]').send_keys("Zeuss_yoyo6995")
+            wd.find_element(By.XPATH, '//*[@id="id_passwd"]').send_keys("Soit@saf157@2026")
             time.sleep(2)
             wd.find_element(By.XPATH, '//*[@id="sign-in"]').click()
             time.sleep(4)
@@ -122,10 +122,10 @@ def inicializar_memoria():
     estado.Acknowledged_by_2 = []
     estado.list_mail_alarma_sent = []
     estado.list_mail_trigger_time_sent = []
-    estado.ntk = 4
+    estado.ntk = 5
     estado.ntk_01 = 0
     estado.ultimo_refresh = time.time()
     estado.var_first_check = 0
-    inicio_ejecucion = time.time()
-    print("Hora de incio de ejecucion de RPA =", inicio_ejecucion)
+    estado.inicio_ejecucion = time.time()
+    print("Hora de incio de ejecucion de RPA =", estado.inicio_ejecucion)
     estado.check_to_add = 0

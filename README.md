@@ -2,6 +2,8 @@
 
 Versión ordenada de `Automatizacion_Orion.py`. Hace lo mismo que el original, solo que el código está separado en módulos.
 
+Corresponde a la versión del original del 07/12/2026.
+
 ## Ejecutar
 
 ```

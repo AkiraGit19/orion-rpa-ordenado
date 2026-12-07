@@ -55,11 +55,9 @@ def _verificar_si_sigue_activa():
                     + str(estado.zz)
                     + "]/table/tbody/tr/td[5]/div/div/span[1]/a/span",
                 ).text
-                print("Rastreo_linea 1458")
                 break
             except:
                 if estado.zz >= 250:
-                    print("Rastreo_linea 1462")
                     break
                 pass
         while True:
@@ -67,7 +65,6 @@ def _verificar_si_sigue_activa():
                 estado.var_triger = wd.find_element(
                     By.XPATH, '//*[@id="ext-gen54"]/div[' + str(estado.zz) + "]/table/tbody/tr/td[7]/div/span"
                 ).text
-                print("Rastreo_linea 1468")
                 break
             except:
                 if estado.zz >= 250:
@@ -77,15 +74,12 @@ def _verificar_si_sigue_activa():
         if estado.var_alarm == estado.Lista_alarmas[estado.i]:
             print("Rastreo_linea 1478")
             if estado.var_triger == estado.trigger_time[estado.i]:
-                print("Rastreo_linea 1480")
                 estado.Lista_alarmas_to_send.append(estado.Lista_alarmas[estado.i])
                 estado.trigger_time_to_send.append(estado.trigger_time[estado.i])
                 estado.Acknowledged_by_to_send.append(estado.Acknowledged_by[estado.i])
-                print("Linea 1538")
                 estado.check_to_send = 1
                 break
             else:
-                print("Rastreo_linea 1486")
                 estado.zz = estado.zz + 1
                 estado.fecha_trigger = datetime.strptime(estado.var_triger, "%m/%d/%Y %I:%M %p").timestamp()
                 estado.Form_trigger_time = datetime.strptime(
@@ -95,10 +89,8 @@ def _verificar_si_sigue_activa():
                     estado.check_to_send = 0
                     estado.List_i_to_eliminate.append(estado.i)
                     print("List_i_to_eliminate = ", estado.List_i_to_eliminate)
-                    print("Linea 1555")
                     break
         else:
-            print("Rastreo_linea 1498")
             estado.zz = estado.zz + 1
             estado.fecha_trigger = datetime.strptime(estado.var_triger, "%m/%d/%Y %I:%M %p").timestamp()
             estado.Form_trigger_time = datetime.strptime(
@@ -107,16 +99,13 @@ def _verificar_si_sigue_activa():
             if estado.fecha_trigger < estado.Form_trigger_time:
                 estado.check_to_send = 0
                 estado.List_i_to_eliminate.append(estado.i)
-                print("Rastreo_linea 1506")
                 print("List_i_to_eliminate = ", estado.List_i_to_eliminate)
-                print("Linea 1569")
                 break
 
 
 def _clasificar_individual_o_masiva():
     """Revisa si es masiva (misma hora de disparo que otra)."""
     if estado.check_to_send == 1:
-        print("Rastreo_linea 1511")
         if estado.element in estado.vistos:
             estado.repetidos.append(estado.element)
             try:
@@ -142,7 +131,6 @@ def _clasificar_individual_o_masiva():
             estado.Acknowledged_by_new.append(estado.Acknowledged_by[estado.i])
         estado.List_i_to_eliminate.append(estado.i)
         print("List_i_to_eliminate = ", estado.List_i_to_eliminate)
-        print("Linea 1615")
 
 
 def agrupar_alarmas_masivas():
@@ -198,7 +186,6 @@ def agrupar_alarmas_masivas():
 def quitar_alarmas_procesadas():
     """Quita las alarmas sin OIT y las ya procesadas."""
     for estado.i, estado.element in enumerate(estado.List2_i_to_eliminate):
-        print("Rastreo_linea 1806")
         estado.trigger_time_2.pop(estado.element - estado.i)
         estado.Lista_alarmas_2.pop(estado.element - estado.i)
         estado.Acknowledged_by_2.pop(estado.element - estado.i)

@@ -208,6 +208,7 @@ import selenium.webdriver.support.ui  # noqa: E402
 
 ESCENARIO = None
 WA = '//*[@id="app"]/div/div/div[3]/div/div[2]/div[1]/div/span/div/span/div/div/div/div[1]/div/div[3]/div[2]'
+CONTACTOS_VARIADOS = True
 WA_FOOTER = '//*[@id="main"]/footer/div[1]/div/span/div/div/div/div[3]/div'
 XP_FILA = '//*[@id="ext-gen54"]/div['
 XP_PAGINA = '//input[contains(@class,"x-tbar-page-number")]'
@@ -336,6 +337,10 @@ class FakeChrome:
             if n < 1 or n > 250 or pos >= len(filas):
                 return None
             nombre, hora, asignado = filas[pos]
+            if '@automation="Acknowledge"' in xp:     # botón para asignarse la alarma
+                if asignado != "Acknowledge":
+                    return None
+                return Elemento(self, "orion", xp, al_clic=lambda: ESCENARIO.asignar(nombre, hora, "usuario.prueba"))
             if "/td[5]/" in xp: return Elemento(self, "orion", xp, nombre)
             if "/td[7]/" in xp: return Elemento(self, "orion", xp, hora)
             if "/td[8]/" in xp: return Elemento(self, "orion", xp, asignado)
@@ -368,6 +373,7 @@ class FakeChrome:
         fijos = ['//*[@id="side"]/div[1]/div/div/div/div/div[1]',
                  '//*[@id="side"]/div[1]/div/div/div/div/div/div/div[3]/div/button',
                  '//*[@id="app"]/div/div/div[3]/div/div[3]/header/header/div/span/div/div[2]/span/div/button/div/div/div[1]/span',
+                 '//*[@id="app"]/div/div/div[3]/div/div[3]/header/header/div/span/div/span/div/span/div/button',
                  "//input[@role='textbox' and @aria-label='Buscar un chat o iniciar uno nuevo']",
                  "//input[@role='textbox' and @aria-label='Buscar nombre, núm. o @nombre de usuario']"]
         if xp in fijos:
@@ -383,7 +389,13 @@ class FakeChrome:
             if b in ESCENARIO.SIN_WHATSAPP:
                 return Elemento(self, "whatsapp", xp) if xp == WA + "/div/div/div/h2/span" else None
             formato = f"+51 {b[:3]} {b[3:6]} {b[6:]}"
-            if xp == WA + "/div[2]/div[2]/div/div/span":
+            # WhatsApp muestra el resultado en distintos lugares según el tipo de contacto
+            variantes = [WA + "/div[2]/div[2]/div/div/span",        # número desconocido sin foto
+                         WA + "/div[2]/div[2]/div[1]/div/span",     # desconocido con foto o @usuario
+                         WA + "/div[2]/div[2]/div[2]/div/span",     # debajo de "Coincide con este número"
+                         WA + "/div/div/div/div/div/div[2]/div[1]/div/div/span/div/div/span"]  # contacto guardado
+            esperado = variantes[int(b[-1]) % 4] if CONTACTOS_VARIADOS else variantes[0]
+            if xp == esperado:
                 def abrir_contacto():
                     self.wa_chat = formato
                 return Elemento(self, "whatsapp", xp, formato, al_clic=abrir_contacto)

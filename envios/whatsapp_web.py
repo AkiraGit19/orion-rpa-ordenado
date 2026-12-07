@@ -118,7 +118,7 @@ def enviar_masivas_por_whatsapp():
             wd.switch_to.window(wd.window_handles[3])
             estado.ListaGrupos = config.GRUPOS_WHATSAPP_MASIVAS
             estado.String_lista_alarms = ""
-            for estado.element in estado.ListaGrupos:
+            for estado.f, estado.element in enumerate(estado.ListaGrupos):
                 _abrir_grupo()
                 _escribir_lista_de_masivas()
                 _enviar_mensaje_de_masivas()
@@ -219,9 +219,12 @@ def _escribir_lista_de_masivas():
                     + str(5 + estado.y)
                     + "]",
                 ).send_keys(Keys.ALT, Keys.ENTER)
-                estado.String_lista_alarms = (
-                    estado.String_lista_alarms + str(estado.Lista_alarmas_repeated[estado.x][estado.y]) + "\n"
-                )
+                if estado.f == 0:
+                    estado.String_lista_alarms = (
+                        estado.String_lista_alarms
+                        + str(estado.Lista_alarmas_repeated[estado.x][estado.y])
+                        + "\n"
+                    )
             estado.list_trigger_time_sent.append(estado.trigger_time_repeated[estado.x][0])
             estado.varhelp = estado.varhelp + len(estado.Lista_alarmas_repeated[estado.x])
             wd.find_element(
@@ -283,11 +286,12 @@ def _escribir_lista_de_masivas():
                         + str(5 + estado.y)
                         + "]",
                     ).send_keys(Keys.ALT, Keys.ENTER)
-                    estado.String_lista_alarms = (
-                        estado.String_lista_alarms
-                        + str(estado.Lista_alarmas_repeated[estado.x][estado.y])
-                        + "\n"
-                    )
+                    if estado.f == 0:
+                        estado.String_lista_alarms = (
+                            estado.String_lista_alarms
+                            + str(estado.Lista_alarmas_repeated[estado.x][estado.y])
+                            + "\n"
+                        )
                 estado.list_trigger_time_sent.append(
                     estado.trigger_time_repeated[estado.x + estado.id_to_next][0]
                 )
@@ -360,6 +364,7 @@ def enviar_whatsapp_a_clientes():
                     for estado.telefono in estado.dic_contactos_telefonos:
                         _abrir_chat_del_numero()
                         _escribir_y_enviar_mensaje_al_cliente()
+                    wd.refresh()
             wd.switch_to.window(wd.window_handles[0])
     except:
         wd.switch_to.window(wd.window_handles[0])
@@ -373,12 +378,16 @@ def _abrir_chat_del_numero():
         lambda: wd.find_element(By.XPATH, '//*[@id="side"]/div[1]/div/div/div/div/div[1]'),
         lambda: wd.find_element(By.XPATH, '//*[@id="side"]/div[1]/div/div/div/div/div[1]').click(),
     )
+    header_whastapp = "any_value"
+    var_contacto_no_tiene_whatsapp = 0
     while True:
+        print("RASTRO LINEA 2799")
         try:
             wd.find_element(
                 By.XPATH,
-                '//*[@id="app"]/div/div/div[3]/div/div[3]/header/header/div/span/div/div[2]/span/div/button/div/div/div[1]/span',
+                '//*[@id="app"]/div/div/div[3]/div/div[3]/header/header/div/span/div/span/div/span/div/button',
             ).click()
+            print("RASTRO LINEA 2809")
             estado.buscador = WebDriverWait(wd, 7).until(
                 EC.element_to_be_clickable(
                     (
@@ -390,91 +399,107 @@ def _abrir_chat_del_numero():
             estado.buscador.click()
             estado.buscador.send_keys(estado.telefono)
             time.sleep(4)
-            estado.header_whastapp = "any_value"
-            estado.var_contacto_no_tiene_whatsapp = 0
-            while estado.header_whastapp != estado.telefono and estado.var_contacto_no_tiene_whatsapp != 1:
-                while True:
-                    try:
-                        wd.find_element(
-                            By.XPATH,
-                            '//*[@id="app"]/div/div/div[3]/div/div[2]/div[1]/div/span/div/span/div/div/div/div[1]/div/div[3]/div[2]/div[2]/div[2]/div/div/span',
-                        )
-                        estado.telefono = wd.find_element(
-                            By.XPATH,
-                            '//*[@id="app"]/div/div/div[3]/div/div[2]/div[1]/div/span/div/span/div/div/div/div[1]/div/div[3]/div[2]/div[2]/div[2]/div/div/span',
-                        ).text
-                        wd.find_element(
-                            By.XPATH,
-                            '//*[@id="app"]/div/div/div[3]/div/div[2]/div[1]/div/span/div/span/div/div/div/div[1]/div/div[3]/div[2]/div[2]/div[2]/div/div/span',
-                        ).click()
-                        break
-                    except:
-                        pass
-                    try:
-                        wd.find_element(
-                            By.XPATH,
-                            '//*[@id="app"]/div/div/div[3]/div/div[2]/div[1]/div/span/div/span/div/div/div/div[1]/div/div[3]/div[2]/div[2]/div[2]/div[1]/div/span',
-                        )
-                        estado.telefono = wd.find_element(
-                            By.XPATH,
-                            '//*[@id="app"]/div/div/div[3]/div/div[2]/div[1]/div/span/div/span/div/div/div/div[1]/div/div[3]/div[2]/div[2]/div[2]/div[1]/div/span',
-                        ).text
-                        wd.find_element(
-                            By.XPATH,
-                            '//*[@id="app"]/div/div/div[3]/div/div[2]/div[1]/div/span/div/span/div/div/div/div[1]/div/div[3]/div[2]/div[2]/div[2]/div[1]/div/span',
-                        ).click()
-                        break
-                    except:
-                        pass
-                    try:
-                        wd.find_element(
-                            By.XPATH,
-                            '//*[@id="app"]/div/div/div[3]/div/div[2]/div[1]/div/span/div/span/div/div/div/div[1]/div/div[3]/div[2]/div[2]/div[2]/div[2]/div/span',
-                        )
-                        estado.telefono = wd.find_element(
-                            By.XPATH,
-                            '//*[@id="app"]/div/div/div[3]/div/div[2]/div[1]/div/span/div/span/div/div/div/div[1]/div/div[3]/div[2]/div[2]/div[2]/div[2]/div/span',
-                        ).text
-                        wd.find_element(
-                            By.XPATH,
-                            '//*[@id="app"]/div/div/div[3]/div/div[2]/div[1]/div/span/div/span/div/div/div/div[1]/div/div[3]/div[2]/div[2]/div[2]/div[2]/div/span',
-                        ).click()
-                        break
-                    except:
-                        pass
-                    try:
-                        wd.find_element(
-                            By.XPATH,
-                            '//*[@id="app"]/div/div/div[3]/div/div[2]/div[1]/div/span/div/span/div/div/div/div[1]/div/div[3]/div[2]/div/div/div/div/div/div[2]/div/div[1]/div/span/div/div/span',
-                        )
-                        estado.telefono = wd.find_element(
-                            By.XPATH,
-                            '//*[@id="app"]/div/div/div[3]/div/div[2]/div[1]/div/span/div/span/div/div/div/div[1]/div/div[3]/div[2]/div/div/div/div/div/div[2]/div/div[1]/div/span/div/div/span',
-                        ).text
-                        wd.find_element(
-                            By.XPATH,
-                            '//*[@id="app"]/div/div/div[3]/div/div[2]/div[1]/div/span/div/span/div/div/div/div[1]/div/div[3]/div[2]/div/div/div/div/div/div[2]/div/div[1]/div/span/div/div/span',
-                        ).click()
-                        break
-                    except:
-                        pass
-                    try:
-                        wd.find_element(
-                            By.XPATH,
-                            '//*[@id="app"]/div/div/div[3]/div/div[2]/div[1]/div/span/div/span/div/div/div/div[1]/div/div[3]/div[2]/div/div/div/h2/span',
-                        )
-                        estado.var_contacto_no_tiene_whatsapp = 1
-                        wd.refresh()
-                        break
-                    except:
-                        pass
-                time.sleep(2)
+            estado.var_check = 5
+            while estado.var_check == 5:
+                estado.var_check = 0
                 try:
-                    estado.header_whastapp = wd.find_element(
+                    wd.find_element(
+                        By.XPATH,
+                        '//*[@id="app"]/div/div/div[3]/div/div[2]/div[1]/div/span/div/span/div/div/div/div[1]/div/div[3]/div[2]/div[2]/div[2]/div/div/span',
+                    )
+                    estado.telefono = wd.find_element(
+                        By.XPATH,
+                        '//*[@id="app"]/div/div/div[3]/div/div[2]/div[1]/div/span/div/span/div/div/div/div[1]/div/div[3]/div[2]/div[2]/div[2]/div/div/span',
+                    ).text
+                    wd.find_element(
+                        By.XPATH,
+                        '//*[@id="app"]/div/div/div[3]/div/div[2]/div[1]/div/span/div/span/div/div/div/div[1]/div/div[3]/div[2]/div[2]/div[2]/div/div/span',
+                    ).click()
+                    break
+                except:
+                    estado.var_check = estado.var_check + 1
+                    pass
+                try:
+                    wd.find_element(
+                        By.XPATH,
+                        '//*[@id="app"]/div/div/div[3]/div/div[2]/div[1]/div/span/div/span/div/div/div/div[1]/div/div[3]/div[2]/div[2]/div[2]/div[1]/div/span',
+                    )
+                    estado.telefono = wd.find_element(
+                        By.XPATH,
+                        '//*[@id="app"]/div/div/div[3]/div/div[2]/div[1]/div/span/div/span/div/div/div/div[1]/div/div[3]/div[2]/div[2]/div[2]/div[1]/div/span',
+                    ).text
+                    wd.find_element(
+                        By.XPATH,
+                        '//*[@id="app"]/div/div/div[3]/div/div[2]/div[1]/div/span/div/span/div/div/div/div[1]/div/div[3]/div[2]/div[2]/div[2]/div[1]/div/span',
+                    ).click()
+                    break
+                except:
+                    estado.var_check = estado.var_check + 1
+                    pass
+                try:
+                    wd.find_element(
+                        By.XPATH,
+                        '//*[@id="app"]/div/div/div[3]/div/div[2]/div[1]/div/span/div/span/div/div/div/div[1]/div/div[3]/div[2]/div[2]/div[2]/div[2]/div/span',
+                    )
+                    estado.telefono = wd.find_element(
+                        By.XPATH,
+                        '//*[@id="app"]/div/div/div[3]/div/div[2]/div[1]/div/span/div/span/div/div/div/div[1]/div/div[3]/div[2]/div[2]/div[2]/div[2]/div/span',
+                    ).text
+                    wd.find_element(
+                        By.XPATH,
+                        '//*[@id="app"]/div/div/div[3]/div/div[2]/div[1]/div/span/div/span/div/div/div/div[1]/div/div[3]/div[2]/div[2]/div[2]/div[2]/div/span',
+                    ).click()
+                    break
+                except:
+                    estado.var_check = estado.var_check + 1
+                    pass
+                try:
+                    wd.find_element(
+                        By.XPATH,
+                        '//*[@id="app"]/div/div/div[3]/div/div[2]/div[1]/div/span/div/span/div/div/div/div[1]/div/div[3]/div[2]/div/div/div/div/div/div[2]/div[1]/div/div/span/div/div/span',
+                    )
+                    estado.telefono = wd.find_element(
+                        By.XPATH,
+                        '//*[@id="app"]/div/div/div[3]/div/div[2]/div[1]/div/span/div/span/div/div/div/div[1]/div/div[3]/div[2]/div/div/div/div/div/div[2]/div[1]/div/div/span/div/div/span',
+                    ).text
+                    wd.find_element(
+                        By.XPATH,
+                        '//*[@id="app"]/div/div/div[3]/div/div[2]/div[1]/div/span/div/span/div/div/div/div[1]/div/div[3]/div[2]/div/div/div/div/div/div[2]/div[1]/div/div/span/div/div/span',
+                    ).click()
+                    break
+                except:
+                    estado.var_check = estado.var_check + 1
+                    pass
+                try:
+                    wd.find_element(
+                        By.XPATH,
+                        '//*[@id="app"]/div/div/div[3]/div/div[2]/div[1]/div/span/div/span/div/div/div/div[1]/div/div[3]/div[2]/div/div/div/h2/span',
+                    )
+                    var_contacto_no_tiene_whatsapp = 1
+                    wd.refresh()
+                    break
+                except:
+                    estado.var_check = estado.var_check + 1
+                    pass
+                time.sleep(2)
+            header_whastapp = "any"
+            print("telefono = ", estado.telefono)
+            while var_contacto_no_tiene_whatsapp != 1 and header_whastapp != estado.telefono:
+                try:
+                    wd.find_element(
+                        By.XPATH, '//*[@id="main"]/header/div[1]/div[2]/div/div/div/div/div/span'
+                    ).text
+                    header_whastapp = wd.find_element(
                         By.XPATH, '//*[@id="main"]/header/div[1]/div[2]/div/div/div/div/div/span'
                     ).text
                 except:
                     pass
+            break
+        except:
+            pass
+    while var_contacto_no_tiene_whatsapp != 1:
+        try:
+            wd.find_element(By.XPATH, '//*[@id="main"]/footer/div[1]/div/span/div/div/div/div[3]/div[1]/p')
             break
         except:
             pass

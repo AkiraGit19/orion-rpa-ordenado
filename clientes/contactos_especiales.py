@@ -153,70 +153,87 @@ def cargar_contactos_del_cliente():
             estado.dic_contactos_telefonos = ["988893649"]
     elif client_5 != -1:
         if estado.List_oit_filter_alarm[estado.i][0] in ["411458", "411459"]:
-            estado.list_mail = ["czc_apurimac@sencico.gob.pe"]
+            estado.list_mail = ["apur19@sencico.gob.pe", "martin.espinoza@accessgeneralcommunication.com"]
             estado.dic_contactos_telefonos = []
         elif estado.List_oit_filter_alarm[estado.i][0] in ["411428", "411429", "411440", "411441"]:
-            estado.list_mail = ["bcalderon@sencico.gob.pe", "slopezm@sencico.gob.pe"]
+            estado.list_mail = [
+                "bcalderon@sencico.gob.pe",
+                "slopezm@sencico.gob.pe",
+                "martin.espinoza@accessgeneralcommunication.com",
+            ]
             estado.dic_contactos_telefonos = []
         elif estado.List_oit_filter_alarm[estado.i][0] in ["411446", "411447"]:
-            estado.list_mail = ["rzamora@sencico.gob.pe"]
+            estado.list_mail = ["rzamora@sencico.gob.pe", "martin.espinoza@accessgeneralcommunication.com"]
             estado.dic_contactos_telefonos = []
         elif estado.List_oit_filter_alarm[estado.i][0] in ["411448", "411449"]:
-            estado.list_mail = ["mzavaleta@sencico.gob.pe"]
+            estado.list_mail = ["mzavaleta@sencico.gob.pe", "martin.espinoza@accessgeneralcommunication.com"]
             estado.dic_contactos_telefonos = []
         elif estado.List_oit_filter_alarm[estado.i][0] in ["411424", "411425"]:
-            estado.list_mail = ["radchiclayo@sencico.gob.pe"]
+            estado.list_mail = [
+                "radchiclayo@sencico.gob.pe",
+                "martin.espinoza@accessgeneralcommunication.com",
+            ]
             estado.dic_contactos_telefonos = []
         elif estado.List_oit_filter_alarm[estado.i][0] in ["411442", "411443"]:
-            estado.list_mail = ["rsantisteban@sencico.gob.pe"]
+            estado.list_mail = [
+                "rsantisteban@sencico.gob.pe",
+                "martin.espinoza@accessgeneralcommunication.com",
+            ]
             estado.dic_contactos_telefonos = []
         elif estado.List_oit_filter_alarm[estado.i][0] in ["411422", "411423"]:
-            estado.list_mail = ["ics_cusco@sencico.gob.pe"]
+            estado.list_mail = ["cus28@sencico.gob.pe", "martin.espinoza@accessgeneralcommunication.com"]
             estado.dic_contactos_telefonos = []
         elif estado.List_oit_filter_alarm[estado.i][0] in ["411444", "411445"]:
-            estado.list_mail = ["khuallpa@sencico.gob.pe"]
+            estado.list_mail = ["khuallpa@sencico.gob.pe", "martin.espinoza@accessgeneralcommunication.com"]
             estado.dic_contactos_telefonos = []
         elif estado.List_oit_filter_alarm[estado.i][0] in ["411434", "411435"]:
-            estado.list_mail = ["craez@sencico.gob.pe"]
+            estado.list_mail = ["craez@sencico.gob.pe", "martin.espinoza@accessgeneralcommunication.com"]
             estado.dic_contactos_telefonos = []
         elif estado.List_oit_filter_alarm[estado.i][0] in ["411436", "411437"]:
-            estado.list_mail = ["asolar@sencico.gob.pe"]
+            estado.list_mail = ["asolar@sencico.gob.pe", "martin.espinoza@accessgeneralcommunication.com"]
             estado.dic_contactos_telefonos = []
         elif estado.List_oit_filter_alarm[estado.i][0] in ["411464", "411465"]:
-            estado.list_mail = ["iquitos01@sencico.gob.pe"]
+            estado.list_mail = ["iquitos01@sencico.gob.pe", "martin.espinoza@accessgeneralcommunication.com"]
             estado.dic_contactos_telefonos = []
         elif estado.List_oit_filter_alarm[estado.i][0] in ["411432", "411433"]:
-            estado.list_mail = ["cmorales@sencico.gob.pe"]
+            estado.list_mail = ["cmorales@sencico.gob.pe", "martin.espinoza@accessgeneralcommunication.com"]
             estado.dic_contactos_telefonos = []
         elif estado.List_oit_filter_alarm[estado.i][0] in ["411456", "411457"]:
-            estado.list_mail = ["ycgmadrededios@sencico.gob.pe"]
+            estado.list_mail = [
+                "ycgmadrededios@sencico.gob.pe",
+                "martin.espinoza@accessgeneralcommunication.com",
+            ]
             estado.dic_contactos_telefonos = []
         elif estado.List_oit_filter_alarm[estado.i][0] in ["411460", "411461"]:
-            estado.list_mail = ["tacna04@sencico.gob.pe"]
+            estado.list_mail = ["tacna36@sencico.gob.pe", "martin.espinoza@accessgeneralcommunication.com"]
             estado.dic_contactos_telefonos = []
         elif estado.List_oit_filter_alarm[estado.i][0] in ["411454", "411455"]:
-            estado.list_mail = ["jrios@sencico.gob.pe"]
+            estado.list_mail = ["jrios@sencico.gob.pe", "martin.espinoza@accessgeneralcommunication.com"]
             estado.dic_contactos_telefonos = []
         elif estado.List_oit_filter_alarm[estado.i][0] in ["411430", "411431"]:
-            estado.list_mail = ["jchavez@sencico.gob.pe"]
+            estado.list_mail = ["jchavez@sencico.gob.pe", "martin.espinoza@accessgeneralcommunication.com"]
             estado.dic_contactos_telefonos = []
         elif estado.List_oit_filter_alarm[estado.i][0] in ["411452", "411453"]:
-            estado.list_mail = ["rlopez@sencico.gob.pe"]
+            estado.list_mail = ["rlopez@sencico.gob.pe", "martin.espinoza@accessgeneralcommunication.com"]
             estado.dic_contactos_telefonos = []
         elif estado.List_oit_filter_alarm[estado.i][0] in ["411462", "411463", "411438", "411439"]:
-            estado.list_mail = ["atm_puno@sencico.gob.pe"]
+            estado.list_mail = ["puno32@sencico.gob.pe", "martin.espinoza@accessgeneralcommunication.com"]
             estado.dic_contactos_telefonos = []
         elif estado.List_oit_filter_alarm[estado.i][0] in ["411420", "411421"]:
-            estado.list_mail = ["mhuaroc@sencico.gob.pe"]
+            estado.list_mail = ["mhuaroc@sencico.gob.pe", "martin.espinoza@accessgeneralcommunication.com"]
             estado.dic_contactos_telefonos = []
         elif estado.List_oit_filter_alarm[estado.i][0] in ["S411450", "S411451"]:
-            estado.list_mail = ["dgonzalo@sencico.gob.pe"]
+            estado.list_mail = ["dgonzalo@sencico.gob.pe", "martin.espinoza@accessgeneralcommunication.com"]
             estado.dic_contactos_telefonos = []
         elif estado.List_oit_filter_alarm[estado.i][0] in ["441847", "441850", "411426", "411427"]:
-            estado.list_mail = ["jpalacios@sencico.gob.pe", "trujillo09@sencico.gob.pe"]
+            estado.list_mail = [
+                "jpalacios@sencico.gob.pe",
+                "amarcelo@sencico.gob.pe",
+                "martin.espinoza@accessgeneralcommunication.com",
+            ]
             estado.dic_contactos_telefonos = []
         elif estado.List_oit_filter_alarm[estado.i][0] in ["411420", "411421"]:
-            estado.list_mail = ["mhuaroc@sencico.gob.pe"]
+            estado.list_mail = ["mhuaroc@sencico.gob.pe", "martin.espinoza@accessgeneralcommunication.com"]
             estado.dic_contactos_telefonos = []
     else:
         estado.list_cell, estado.list_mail, estado.dic_contactos_telefonos = obtener_contactos(estado.element)
