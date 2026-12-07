@@ -1,0 +1,7 @@
+# Mismas librerías que usa el RPA original (sin versiones fijas: la PC de producción ya las tiene).
+selenium
+pandas
+openpyxl
+numpy
+rapidfuzz
+sentence-transformers
