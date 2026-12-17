@@ -10124,6 +10124,2562 @@
       "asunto": "+51 919 545 412",
       "detalle": "Mensaje WhatsApp enviado",
       "referencia": "SPSA"
+    },
+    {
+      "id": "2026-12-07T10:29:01-05:00-correo_individual-SPSA",
+      "tipo": "correo_individual",
+      "fecha_hora": "2026-12-07T10:29:01-05:00",
+      "cantidad": 1,
+      "asunto": "MONITOREO | STATUS: SERVICE DOWN | SPSA - DBA - S471879 - PASTOR SEVILLA 1",
+      "detalle": "Correo enviado",
+      "referencia": "SPSA"
+    },
+    {
+      "id": "2026-12-07T10:29:37-05:00-whatsapp-SPSA",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-07T10:29:37-05:00",
+      "cantidad": 1,
+      "asunto": "Jhonny Llanos",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "SPSA"
+    },
+    {
+      "id": "2026-12-07T10:29:53-05:00-whatsapp-SPSA",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-07T10:29:53-05:00",
+      "cantidad": 1,
+      "asunto": "Daniel Llanos",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "SPSA"
+    },
+    {
+      "id": "2026-12-07T10:30:08-05:00-whatsapp-SPSA",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-07T10:30:08-05:00",
+      "cantidad": 1,
+      "asunto": "+51 919 545 412",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "SPSA"
+    },
+    {
+      "id": "2026-12-07T13:00:01-05:00-correo_masiva-PRISONTEC",
+      "tipo": "correo_masiva",
+      "fecha_hora": "2026-12-07T13:00:01-05:00",
+      "cantidad": 1,
+      "asunto": "MONITOREO | STATUS: SERVICE DOWN | PRISONTEC S.A.C. - S383861 - CALLE LAS CORVINAS (CHANCHAMAYO - CHANCHAMAYO - JUNíN)",
+      "detalle": "Correo enviado",
+      "referencia": "PRISONTEC"
+    },
+    {
+      "id": "2026-12-07T13:00:55-05:00-correo_masiva-SPSA",
+      "tipo": "correo_masiva",
+      "fecha_hora": "2026-12-07T13:00:55-05:00",
+      "cantidad": 1,
+      "asunto": "MONITOREO | STATUS: SERVICE DOWN | SPSA - DBA - S413993 - MASS_CARRION_12",
+      "detalle": "Correo enviado",
+      "referencia": "SPSA"
+    },
+    {
+      "id": "2026-12-10T06:50:49-05:00-correo_masiva-MINISTERIO DE ECONOMIA Y FINANZAS - MEF",
+      "tipo": "correo_masiva",
+      "fecha_hora": "2026-12-10T06:50:49-05:00",
+      "cantidad": 1,
+      "asunto": "MONITOREO | STATUS: SERVICE DOWN | S486953 - DBA - CONECTAMEF_HUANUCO_RESPALDO",
+      "detalle": "Correo enviado",
+      "referencia": "MINISTERIO DE ECONOMIA Y FINANZAS - MEF"
+    },
+    {
+      "id": "2026-12-10T06:51:45-05:00-correo_masiva-MINISTERIO DE ECONOMIA Y FINANZAS - MEF",
+      "tipo": "correo_masiva",
+      "fecha_hora": "2026-12-10T06:51:45-05:00",
+      "cantidad": 1,
+      "asunto": "MONITOREO | STATUS: SERVICE DOWN | S486952 - DBA - CONECTAMEF_HUANUCO_PRINCIPAL",
+      "detalle": "Correo enviado",
+      "referencia": "MINISTERIO DE ECONOMIA Y FINANZAS - MEF"
+    },
+    {
+      "id": "2026-12-10T07:01:22-05:00-masiva-masivo",
+      "tipo": "masiva",
+      "fecha_hora": "2026-12-10T07:01:22-05:00",
+      "cantidad": 1,
+      "asunto": "S486953 - DBA - CONECTAMEF_HUANUCO_RESPALDO\nS486952 - DBA - CONECTAMEF_HUANUCO_PRINCIPAL\n",
+      "detalle": "Evento masivo enviado por WhatsApp",
+      "referencia": "masivo"
+    },
+    {
+      "id": "2026-12-10T07:02:27-05:00-whatsapp-MINISTERIO DE ECONOMIA Y FINANZAS - MEF",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-10T07:02:27-05:00",
+      "cantidad": 1,
+      "asunto": "@sulises300",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "MINISTERIO DE ECONOMIA Y FINANZAS - MEF"
+    },
+    {
+      "id": "2026-12-10T07:02:43-05:00-whatsapp-MINISTERIO DE ECONOMIA Y FINANZAS - MEF",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-10T07:02:43-05:00",
+      "cantidad": 1,
+      "asunto": "@JuanRojasS89",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "MINISTERIO DE ECONOMIA Y FINANZAS - MEF"
+    },
+    {
+      "id": "2026-12-10T07:02:56-05:00-whatsapp-MINISTERIO DE ECONOMIA Y FINANZAS - MEF",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-10T07:02:56-05:00",
+      "cantidad": 1,
+      "asunto": "+51 989 854 373",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "MINISTERIO DE ECONOMIA Y FINANZAS - MEF"
+    },
+    {
+      "id": "2026-12-10T07:03:43-05:00-whatsapp-MINISTERIO DE ECONOMIA Y FINANZAS - MEF",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-10T07:03:43-05:00",
+      "cantidad": 1,
+      "asunto": "@sulises300",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "MINISTERIO DE ECONOMIA Y FINANZAS - MEF"
+    },
+    {
+      "id": "2026-12-10T07:03:57-05:00-whatsapp-MINISTERIO DE ECONOMIA Y FINANZAS - MEF",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-10T07:03:57-05:00",
+      "cantidad": 1,
+      "asunto": "@JuanRojasS89",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "MINISTERIO DE ECONOMIA Y FINANZAS - MEF"
+    },
+    {
+      "id": "2026-12-10T07:04:10-05:00-whatsapp-MINISTERIO DE ECONOMIA Y FINANZAS - MEF",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-10T07:04:10-05:00",
+      "cantidad": 1,
+      "asunto": "+51 989 854 373",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "MINISTERIO DE ECONOMIA Y FINANZAS - MEF"
+    },
+    {
+      "id": "2026-12-10T07:11:13-05:00-correo_individual-UNIVERSIDAD CESAR VALLEJO UCV",
+      "tipo": "correo_individual",
+      "fecha_hora": "2026-12-10T07:11:13-05:00",
+      "cantidad": 1,
+      "asunto": "MONITOREO | STATUS: SERVICE DOWN | S486044-UCV-Lima Centro",
+      "detalle": "Correo enviado",
+      "referencia": "UNIVERSIDAD CESAR VALLEJO UCV"
+    },
+    {
+      "id": "2026-12-10T07:11:43-05:00-whatsapp-UNIVERSIDAD CESAR VALLEJO UCV",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-10T07:11:43-05:00",
+      "cantidad": 1,
+      "asunto": "@emerscroll",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "UNIVERSIDAD CESAR VALLEJO UCV"
+    },
+    {
+      "id": "2026-12-10T07:23:10-05:00-correo_individual-COMPAÑIA HARD DISCOUNT S.A.C.",
+      "tipo": "correo_individual",
+      "fecha_hora": "2026-12-10T07:23:10-05:00",
+      "cantidad": 1,
+      "asunto": "MONITOREO | STATUS: SERVICE DOWN | S446002 DBA - Compañia Hard Discount",
+      "detalle": "Correo enviado",
+      "referencia": "COMPAÑIA HARD DISCOUNT S.A.C."
+    },
+    {
+      "id": "2026-12-10T07:23:40-05:00-whatsapp-COMPAÑIA HARD DISCOUNT S.A.C.",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-10T07:23:40-05:00",
+      "cantidad": 1,
+      "asunto": "Jhonny Llanos",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "COMPAÑIA HARD DISCOUNT S.A.C."
+    },
+    {
+      "id": "2026-12-10T07:23:54-05:00-whatsapp-COMPAÑIA HARD DISCOUNT S.A.C.",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-10T07:23:54-05:00",
+      "cantidad": 1,
+      "asunto": "Daniel Llanos",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "COMPAÑIA HARD DISCOUNT S.A.C."
+    },
+    {
+      "id": "2026-12-10T07:24:08-05:00-whatsapp-COMPAÑIA HARD DISCOUNT S.A.C.",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-10T07:24:08-05:00",
+      "cantidad": 1,
+      "asunto": "+51 919 545 412",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "COMPAÑIA HARD DISCOUNT S.A.C."
+    },
+    {
+      "id": "2026-12-10T09:23:05-05:00-correo_individual-COMPAÑIA HARD DISCOUNT S.A.C.",
+      "tipo": "correo_individual",
+      "fecha_hora": "2026-12-10T09:23:05-05:00",
+      "cantidad": 1,
+      "asunto": "MONITOREO | STATUS: SERVICE DOWN | COMPAÑIA HARD DISCOUNT S.A.C. DBA S430042",
+      "detalle": "Correo enviado",
+      "referencia": "COMPAÑIA HARD DISCOUNT S.A.C."
+    },
+    {
+      "id": "2026-12-10T09:23:28-05:00-whatsapp-COMPAÑIA HARD DISCOUNT S.A.C.",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-10T09:23:28-05:00",
+      "cantidad": 1,
+      "asunto": "Jhonny Llanos",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "COMPAÑIA HARD DISCOUNT S.A.C."
+    },
+    {
+      "id": "2026-12-10T09:23:41-05:00-whatsapp-COMPAÑIA HARD DISCOUNT S.A.C.",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-10T09:23:41-05:00",
+      "cantidad": 1,
+      "asunto": "Daniel Llanos",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "COMPAÑIA HARD DISCOUNT S.A.C."
+    },
+    {
+      "id": "2026-12-10T09:23:54-05:00-whatsapp-COMPAÑIA HARD DISCOUNT S.A.C.",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-10T09:23:54-05:00",
+      "cantidad": 1,
+      "asunto": "+51 919 545 412",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "COMPAÑIA HARD DISCOUNT S.A.C."
+    },
+    {
+      "id": "2026-12-10T10:10:59-05:00-correo_individual-UNNA TRANSPORTE S.A.C.",
+      "tipo": "correo_individual",
+      "fecha_hora": "2026-12-10T10:10:59-05:00",
+      "cantidad": 1,
+      "asunto": "MONITOREO | STATUS: SERVICE DOWN | UNNA TRANSPORTE-DBA-S392280",
+      "detalle": "Correo enviado",
+      "referencia": "UNNA TRANSPORTE S.A.C."
+    },
+    {
+      "id": "2026-12-10T10:11:38-05:00-whatsapp-UNNA TRANSPORTE S.A.C.",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-10T10:11:38-05:00",
+      "cantidad": 1,
+      "asunto": "+51 920 152 266",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "UNNA TRANSPORTE S.A.C."
+    },
+    {
+      "id": "2026-12-10T20:20:23-05:00-correo_masiva-COMPARTAMOS",
+      "tipo": "correo_masiva",
+      "fecha_hora": "2026-12-10T20:20:23-05:00",
+      "cantidad": 1,
+      "asunto": "MONITOREO | STATUS: SERVICE DOWN | COMPARTAMOS BANCO S.A. - DBA - S487573- Olmos",
+      "detalle": "Correo enviado",
+      "referencia": "COMPARTAMOS"
+    },
+    {
+      "id": "2026-12-10T20:21:21-05:00-correo_masiva-COMPARTAMOS",
+      "tipo": "correo_masiva",
+      "fecha_hora": "2026-12-10T20:21:21-05:00",
+      "cantidad": 1,
+      "asunto": "MONITOREO | STATUS: SERVICE DOWN | COMPARTAMOS BANCO S.A. - DBI - S487574 - Olmos",
+      "detalle": "Correo enviado",
+      "referencia": "COMPARTAMOS"
+    },
+    {
+      "id": "2026-12-10T20:55:59-05:00-masiva-masivo",
+      "tipo": "masiva",
+      "fecha_hora": "2026-12-10T20:55:59-05:00",
+      "cantidad": 1,
+      "asunto": "COMPARTAMOS BANCO S.A. - DBA - S487573- Olmos\nCOMPARTAMOS BANCO S.A. - DBI - S487574 - Olmos\n",
+      "detalle": "Evento masivo enviado por WhatsApp",
+      "referencia": "masivo"
+    },
+    {
+      "id": "2026-12-10T20:56:24-05:00-whatsapp-COMPARTAMOS",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-10T20:56:24-05:00",
+      "cantidad": 1,
+      "asunto": "+51 922 897 744",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "COMPARTAMOS"
+    },
+    {
+      "id": "2026-12-10T20:56:37-05:00-whatsapp-COMPARTAMOS",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-10T20:56:37-05:00",
+      "cantidad": 1,
+      "asunto": "@eshuanm",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "COMPARTAMOS"
+    },
+    {
+      "id": "2026-12-10T20:56:49-05:00-whatsapp-COMPARTAMOS",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-10T20:56:49-05:00",
+      "cantidad": 1,
+      "asunto": "+51 985 047 429",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "COMPARTAMOS"
+    },
+    {
+      "id": "2026-12-10T20:56:59-05:00-whatsapp-COMPARTAMOS",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-10T20:56:59-05:00",
+      "cantidad": 1,
+      "asunto": "+51 944 656 115",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "COMPARTAMOS"
+    },
+    {
+      "id": "2026-12-10T20:57:10-05:00-whatsapp-COMPARTAMOS",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-10T20:57:10-05:00",
+      "cantidad": 1,
+      "asunto": "+51 986 653 901",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "COMPARTAMOS"
+    },
+    {
+      "id": "2026-12-10T20:57:38-05:00-whatsapp-COMPARTAMOS",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-10T20:57:38-05:00",
+      "cantidad": 1,
+      "asunto": "+51 922 897 744",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "COMPARTAMOS"
+    },
+    {
+      "id": "2026-12-10T20:57:49-05:00-whatsapp-COMPARTAMOS",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-10T20:57:49-05:00",
+      "cantidad": 1,
+      "asunto": "@eshuanm",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "COMPARTAMOS"
+    },
+    {
+      "id": "2026-12-10T20:58:00-05:00-whatsapp-COMPARTAMOS",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-10T20:58:00-05:00",
+      "cantidad": 1,
+      "asunto": "+51 985 047 429",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "COMPARTAMOS"
+    },
+    {
+      "id": "2026-12-10T20:58:11-05:00-whatsapp-COMPARTAMOS",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-10T20:58:11-05:00",
+      "cantidad": 1,
+      "asunto": "+51 944 656 115",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "COMPARTAMOS"
+    },
+    {
+      "id": "2026-12-10T20:58:22-05:00-whatsapp-COMPARTAMOS",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-10T20:58:22-05:00",
+      "cantidad": 1,
+      "asunto": "+51 986 653 901",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "COMPARTAMOS"
+    },
+    {
+      "id": "2026-12-10T21:17:19-05:00-correo_individual-COMPAÑIA HARD DISCOUNT S.A.C.",
+      "tipo": "correo_individual",
+      "fecha_hora": "2026-12-10T21:17:19-05:00",
+      "cantidad": 1,
+      "asunto": "MONITOREO | STATUS: SERVICE DOWN | COMPAÑIA HARD DISCOUNT S.A.C. - DBA - S477876 - AV GUILLERMO GULMAN NRO. 836 MZ. B LTE. 16 URB. SAN JOSE - PIURA",
+      "detalle": "Correo enviado",
+      "referencia": "COMPAÑIA HARD DISCOUNT S.A.C."
+    },
+    {
+      "id": "2026-12-10T21:17:42-05:00-whatsapp-COMPAÑIA HARD DISCOUNT S.A.C.",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-10T21:17:42-05:00",
+      "cantidad": 1,
+      "asunto": "Jhonny Llanos",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "COMPAÑIA HARD DISCOUNT S.A.C."
+    },
+    {
+      "id": "2026-12-10T21:17:56-05:00-whatsapp-COMPAÑIA HARD DISCOUNT S.A.C.",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-10T21:17:56-05:00",
+      "cantidad": 1,
+      "asunto": "Daniel Llanos",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "COMPAÑIA HARD DISCOUNT S.A.C."
+    },
+    {
+      "id": "2026-12-10T21:18:08-05:00-whatsapp-COMPAÑIA HARD DISCOUNT S.A.C.",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-10T21:18:08-05:00",
+      "cantidad": 1,
+      "asunto": "+51 919 545 412",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "COMPAÑIA HARD DISCOUNT S.A.C."
+    },
+    {
+      "id": "2026-12-10T21:58:51-05:00-correo_individual-LA TINKA S.A.",
+      "tipo": "correo_individual",
+      "fecha_hora": "2026-12-10T21:58:51-05:00",
+      "cantidad": 1,
+      "asunto": "MONITOREO | STATUS: SERVICE DOWN | LA TINKA - DBI - S391728 - SAN JUAN DE LURIGANCHO",
+      "detalle": "Correo enviado",
+      "referencia": "LA TINKA S.A."
+    },
+    {
+      "id": "2026-12-10T21:59:37-05:00-whatsapp-LA TINKA S.A.",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-10T21:59:37-05:00",
+      "cantidad": 1,
+      "asunto": "+51 926 914 797",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "LA TINKA S.A."
+    },
+    {
+      "id": "2026-12-10T22:38:10-05:00-correo_masiva-COMPARTAMOS",
+      "tipo": "correo_masiva",
+      "fecha_hora": "2026-12-10T22:38:10-05:00",
+      "cantidad": 1,
+      "asunto": "MONITOREO | STATUS: SERVICE DOWN | COMPARTAMOS - DBI - S487470 - 78_Tambo grande",
+      "detalle": "Correo enviado",
+      "referencia": "COMPARTAMOS"
+    },
+    {
+      "id": "2026-12-10T22:39:11-05:00-correo_masiva-COMPARTAMOS",
+      "tipo": "correo_masiva",
+      "fecha_hora": "2026-12-10T22:39:11-05:00",
+      "cantidad": 1,
+      "asunto": "MONITOREO | STATUS: SERVICE DOWN | COMPARTAMOS - DBA - S487471 - 78_Tambo grande",
+      "detalle": "Correo enviado",
+      "referencia": "COMPARTAMOS"
+    },
+    {
+      "id": "2026-12-10T22:39:37-05:00-masiva-masivo",
+      "tipo": "masiva",
+      "fecha_hora": "2026-12-10T22:39:37-05:00",
+      "cantidad": 1,
+      "asunto": "COMPARTAMOS - DBI - S487470 - 78_Tambo grande\nCOMPARTAMOS - DBA - S487471 - 78_Tambo grande\n",
+      "detalle": "Evento masivo enviado por WhatsApp",
+      "referencia": "masivo"
+    },
+    {
+      "id": "2026-12-10T22:40:00-05:00-whatsapp-COMPARTAMOS",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-10T22:40:00-05:00",
+      "cantidad": 1,
+      "asunto": "+51 922 897 744",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "COMPARTAMOS"
+    },
+    {
+      "id": "2026-12-10T22:40:13-05:00-whatsapp-COMPARTAMOS",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-10T22:40:13-05:00",
+      "cantidad": 1,
+      "asunto": "@eshuanm",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "COMPARTAMOS"
+    },
+    {
+      "id": "2026-12-10T22:40:26-05:00-whatsapp-COMPARTAMOS",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-10T22:40:26-05:00",
+      "cantidad": 1,
+      "asunto": "+51 985 047 429",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "COMPARTAMOS"
+    },
+    {
+      "id": "2026-12-10T22:40:39-05:00-whatsapp-COMPARTAMOS",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-10T22:40:39-05:00",
+      "cantidad": 1,
+      "asunto": "+51 944 656 115",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "COMPARTAMOS"
+    },
+    {
+      "id": "2026-12-10T22:40:51-05:00-whatsapp-COMPARTAMOS",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-10T22:40:51-05:00",
+      "cantidad": 1,
+      "asunto": "+51 986 653 901",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "COMPARTAMOS"
+    },
+    {
+      "id": "2026-12-10T22:41:24-05:00-whatsapp-COMPARTAMOS",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-10T22:41:24-05:00",
+      "cantidad": 1,
+      "asunto": "+51 922 897 744",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "COMPARTAMOS"
+    },
+    {
+      "id": "2026-12-10T22:41:37-05:00-whatsapp-COMPARTAMOS",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-10T22:41:37-05:00",
+      "cantidad": 1,
+      "asunto": "@eshuanm",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "COMPARTAMOS"
+    },
+    {
+      "id": "2026-12-10T22:41:50-05:00-whatsapp-COMPARTAMOS",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-10T22:41:50-05:00",
+      "cantidad": 1,
+      "asunto": "+51 985 047 429",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "COMPARTAMOS"
+    },
+    {
+      "id": "2026-12-10T22:42:02-05:00-whatsapp-COMPARTAMOS",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-10T22:42:02-05:00",
+      "cantidad": 1,
+      "asunto": "+51 944 656 115",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "COMPARTAMOS"
+    },
+    {
+      "id": "2026-12-10T22:42:15-05:00-whatsapp-COMPARTAMOS",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-10T22:42:15-05:00",
+      "cantidad": 1,
+      "asunto": "+51 986 653 901",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "COMPARTAMOS"
+    },
+    {
+      "id": "2026-12-10T23:29:09-05:00-correo_masiva-SPSA",
+      "tipo": "correo_masiva",
+      "fecha_hora": "2026-12-10T23:29:09-05:00",
+      "cantidad": 1,
+      "asunto": "MONITOREO | STATUS: SERVICE DOWN | SPSA - DBA - S414155 - MASS_NICOLINI_2",
+      "detalle": "Correo enviado",
+      "referencia": "SPSA"
+    },
+    {
+      "id": "2026-12-10T23:29:44-05:00-correo_masiva-MINISTERIO DEL AMBIENTE",
+      "tipo": "correo_masiva",
+      "fecha_hora": "2026-12-10T23:29:44-05:00",
+      "cantidad": 1,
+      "asunto": "MONITOREO | STATUS: SERVICE DOWN | MINISTERIO DEL AMBIENTE - TELEFONIA DIGITAL - S387452 - (LIMA-LIMA-SAN ISIDRO)",
+      "detalle": "Correo enviado",
+      "referencia": "MINISTERIO DEL AMBIENTE"
+    },
+    {
+      "id": "2026-12-10T23:30:09-05:00-masiva-masivo",
+      "tipo": "masiva",
+      "fecha_hora": "2026-12-10T23:30:09-05:00",
+      "cantidad": 1,
+      "asunto": "SPSA - DBA - S414155 - MASS_NICOLINI_2\nMINISTERIO DEL AMBIENTE - TELEFONIA DIGITAL - S387452 - (LIMA-LIMA-SAN ISIDRO)\n",
+      "detalle": "Evento masivo enviado por WhatsApp",
+      "referencia": "masivo"
+    },
+    {
+      "id": "2026-12-10T23:30:36-05:00-whatsapp-SPSA",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-10T23:30:36-05:00",
+      "cantidad": 1,
+      "asunto": "Jhonny Llanos",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "SPSA"
+    },
+    {
+      "id": "2026-12-10T23:30:49-05:00-whatsapp-SPSA",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-10T23:30:49-05:00",
+      "cantidad": 1,
+      "asunto": "Daniel Llanos",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "SPSA"
+    },
+    {
+      "id": "2026-12-10T23:31:02-05:00-whatsapp-SPSA",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-10T23:31:02-05:00",
+      "cantidad": 1,
+      "asunto": "+51 919 545 412",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "SPSA"
+    },
+    {
+      "id": "2026-12-10T23:31:59-05:00-whatsapp-MINISTERIO DEL AMBIENTE",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-10T23:31:59-05:00",
+      "cantidad": 1,
+      "asunto": "+51 991 114 699",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "MINISTERIO DEL AMBIENTE"
+    },
+    {
+      "id": "2026-12-10T23:37:53-05:00-correo_individual-OPTICAL NETWORKS",
+      "tipo": "correo_individual",
+      "fecha_hora": "2026-12-10T23:37:53-05:00",
+      "cantidad": 1,
+      "asunto": "MONITOREO | STATUS: SERVICE DOWN | OPTICAL S420049-S420050 [DEMARCADOR]",
+      "detalle": "Correo enviado",
+      "referencia": "OPTICAL NETWORKS"
+    },
+    {
+      "id": "2026-12-10T23:38:22-05:00-whatsapp-OPTICAL NETWORKS",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-10T23:38:22-05:00",
+      "cantidad": 1,
+      "asunto": "+51 981 116 382",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "OPTICAL NETWORKS"
+    },
+    {
+      "id": "2026-12-10T23:38:37-05:00-whatsapp-OPTICAL NETWORKS",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-10T23:38:37-05:00",
+      "cantidad": 1,
+      "asunto": "+51 955 479 767",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "OPTICAL NETWORKS"
+    },
+    {
+      "id": "2026-12-10T23:38:51-05:00-whatsapp-OPTICAL NETWORKS",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-10T23:38:51-05:00",
+      "cantidad": 1,
+      "asunto": "+51 936 113 959",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "OPTICAL NETWORKS"
+    },
+    {
+      "id": "2026-12-10T23:39:06-05:00-whatsapp-OPTICAL NETWORKS",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-10T23:39:06-05:00",
+      "cantidad": 1,
+      "asunto": "+51 960 181 633",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "OPTICAL NETWORKS"
+    },
+    {
+      "id": "2026-12-10T23:55:53-05:00-correo_individual-UNIVERSIDAD CESAR VALLEJO UCV",
+      "tipo": "correo_individual",
+      "fecha_hora": "2026-12-10T23:55:53-05:00",
+      "cantidad": 1,
+      "asunto": "MONITOREO | STATUS: SERVICE DOWN | S486044-UCV-Lima Centro",
+      "detalle": "Correo enviado",
+      "referencia": "UNIVERSIDAD CESAR VALLEJO UCV"
+    },
+    {
+      "id": "2026-12-10T23:56:22-05:00-whatsapp-UNIVERSIDAD CESAR VALLEJO UCV",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-10T23:56:22-05:00",
+      "cantidad": 1,
+      "asunto": "@emerscroll",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "UNIVERSIDAD CESAR VALLEJO UCV"
+    },
+    {
+      "id": "2026-12-11T00:36:09-05:00-correo_individual-UNNA TRANSPORTE S.A.C.",
+      "tipo": "correo_individual",
+      "fecha_hora": "2026-12-11T00:36:09-05:00",
+      "cantidad": 1,
+      "asunto": "MONITOREO | STATUS: SERVICE DOWN | UNNA TRANSPORTE - EX CONCESION CANCHAQUE - DBA - S392285",
+      "detalle": "Correo enviado",
+      "referencia": "UNNA TRANSPORTE S.A.C."
+    },
+    {
+      "id": "2026-12-11T00:36:54-05:00-whatsapp-UNNA TRANSPORTE S.A.C.",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-11T00:36:54-05:00",
+      "cantidad": 1,
+      "asunto": "+51 920 152 266",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "UNNA TRANSPORTE S.A.C."
+    },
+    {
+      "id": "2026-12-11T01:33:13-05:00-correo_masiva-FRANQUICIAS ALIMENTARIAS S.A.",
+      "tipo": "correo_masiva",
+      "fecha_hora": "2026-12-11T01:33:13-05:00",
+      "cantidad": 1,
+      "asunto": "MONITOREO | STATUS: SERVICE DOWN | FRANQUICIAS ALIMENTARIAS S.A. S490143 20Mbps",
+      "detalle": "Correo enviado",
+      "referencia": "FRANQUICIAS ALIMENTARIAS S.A."
+    },
+    {
+      "id": "2026-12-11T01:33:48-05:00-correo_masiva-COMPAÑIA MINERA ZAFRANAL S.A.C.",
+      "tipo": "correo_masiva",
+      "fecha_hora": "2026-12-11T01:33:48-05:00",
+      "cantidad": 1,
+      "asunto": "MONITOREO | STATUS: SERVICE DOWN | COMPAÑIA MINERA ZAFRANAL S.A.C. - DBI - S409712",
+      "detalle": "Correo enviado",
+      "referencia": "COMPAÑIA MINERA ZAFRANAL S.A.C."
+    },
+    {
+      "id": "2026-12-11T01:34:16-05:00-masiva-masivo",
+      "tipo": "masiva",
+      "fecha_hora": "2026-12-11T01:34:16-05:00",
+      "cantidad": 1,
+      "asunto": "FRANQUICIAS ALIMENTARIAS S.A. S490143 20Mbps\nCOMPAÑIA MINERA ZAFRANAL S.A.C. - DBI - S409712\n",
+      "detalle": "Evento masivo enviado por WhatsApp",
+      "referencia": "masivo"
+    },
+    {
+      "id": "2026-12-11T01:34:42-05:00-whatsapp-FRANQUICIAS ALIMENTARIAS S.A.",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-11T01:34:42-05:00",
+      "cantidad": 1,
+      "asunto": "@jbances27",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "FRANQUICIAS ALIMENTARIAS S.A."
+    },
+    {
+      "id": "2026-12-11T01:34:55-05:00-whatsapp-FRANQUICIAS ALIMENTARIAS S.A.",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-11T01:34:55-05:00",
+      "cantidad": 1,
+      "asunto": "@EsromAP",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "FRANQUICIAS ALIMENTARIAS S.A."
+    },
+    {
+      "id": "2026-12-11T02:17:45-05:00-correo_individual-FINANCIERA OH S.A.",
+      "tipo": "correo_individual",
+      "fecha_hora": "2026-12-11T02:17:45-05:00",
+      "cantidad": 1,
+      "asunto": "MONITOREO | STATUS: SERVICE DOWN | FINANCIERA OH - DBA - S443804",
+      "detalle": "Correo enviado",
+      "referencia": "FINANCIERA OH S.A."
+    },
+    {
+      "id": "2026-12-11T02:27:29-05:00-correo_individual-COMPAÑIA HARD DISCOUNT S.A.C.",
+      "tipo": "correo_individual",
+      "fecha_hora": "2026-12-11T02:27:29-05:00",
+      "cantidad": 1,
+      "asunto": "MONITOREO | STATUS: SERVICE DOWN | COMPAÑIA HARD DISCOUNT S.A.C. - DBA - S418936",
+      "detalle": "Correo enviado",
+      "referencia": "COMPAÑIA HARD DISCOUNT S.A.C."
+    },
+    {
+      "id": "2026-12-11T02:27:57-05:00-whatsapp-COMPAÑIA HARD DISCOUNT S.A.C.",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-11T02:27:57-05:00",
+      "cantidad": 1,
+      "asunto": "Jhonny Llanos",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "COMPAÑIA HARD DISCOUNT S.A.C."
+    },
+    {
+      "id": "2026-12-11T02:28:12-05:00-whatsapp-COMPAÑIA HARD DISCOUNT S.A.C.",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-11T02:28:12-05:00",
+      "cantidad": 1,
+      "asunto": "Daniel Llanos",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "COMPAÑIA HARD DISCOUNT S.A.C."
+    },
+    {
+      "id": "2026-12-11T02:28:26-05:00-whatsapp-COMPAÑIA HARD DISCOUNT S.A.C.",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-11T02:28:26-05:00",
+      "cantidad": 1,
+      "asunto": "+51 919 545 412",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "COMPAÑIA HARD DISCOUNT S.A.C."
+    },
+    {
+      "id": "2026-12-11T03:13:56-05:00-correo_individual-SPSA",
+      "tipo": "correo_individual",
+      "fecha_hora": "2026-12-11T03:13:56-05:00",
+      "cantidad": 1,
+      "asunto": "MONITOREO | STATUS: SERVICE DOWN | SPSA - DBA - S414172 - MASS_EJERCITO_9",
+      "detalle": "Correo enviado",
+      "referencia": "SPSA"
+    },
+    {
+      "id": "2026-12-11T03:14:17-05:00-whatsapp-SPSA",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-11T03:14:17-05:00",
+      "cantidad": 1,
+      "asunto": "Jhonny Llanos",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "SPSA"
+    },
+    {
+      "id": "2026-12-11T03:14:30-05:00-whatsapp-SPSA",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-11T03:14:30-05:00",
+      "cantidad": 1,
+      "asunto": "Daniel Llanos",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "SPSA"
+    },
+    {
+      "id": "2026-12-11T03:14:43-05:00-whatsapp-SPSA",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-11T03:14:43-05:00",
+      "cantidad": 1,
+      "asunto": "+51 919 545 412",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "SPSA"
+    },
+    {
+      "id": "2026-12-11T03:20:52-05:00-correo_individual-SPSA",
+      "tipo": "correo_individual",
+      "fecha_hora": "2026-12-11T03:20:52-05:00",
+      "cantidad": 1,
+      "asunto": "MONITOREO | STATUS: SERVICE DOWN | SPSA - DBA - S471901 - MASS_ IZAGUIA3_SMP_MS",
+      "detalle": "Correo enviado",
+      "referencia": "SPSA"
+    },
+    {
+      "id": "2026-12-11T03:21:13-05:00-whatsapp-SPSA",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-11T03:21:13-05:00",
+      "cantidad": 1,
+      "asunto": "Jhonny Llanos",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "SPSA"
+    },
+    {
+      "id": "2026-12-11T03:21:26-05:00-whatsapp-SPSA",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-11T03:21:26-05:00",
+      "cantidad": 1,
+      "asunto": "Daniel Llanos",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "SPSA"
+    },
+    {
+      "id": "2026-12-11T03:21:39-05:00-whatsapp-SPSA",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-11T03:21:39-05:00",
+      "cantidad": 1,
+      "asunto": "+51 919 545 412",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "SPSA"
+    },
+    {
+      "id": "2026-12-11T04:00:35-05:00-correo_individual-IG Networks",
+      "tipo": "correo_individual",
+      "fecha_hora": "2026-12-11T04:00:35-05:00",
+      "cantidad": 1,
+      "asunto": "MONITOREO | STATUS: SERVICE DOWN | IG NETWORKS-DBA-S405667-S405668",
+      "detalle": "Correo enviado",
+      "referencia": "IG Networks"
+    },
+    {
+      "id": "2026-12-11T04:36:13-05:00-correo_individual-COOPERATIVA DE AHORRO Y CREDITO DE SUB OFICIALES",
+      "tipo": "correo_individual",
+      "fecha_hora": "2026-12-11T04:36:13-05:00",
+      "cantidad": 1,
+      "asunto": "MONITOREO | STATUS: SERVICE DOWN | COOPERATIVA DE AHORRO Y CREDITO DE SUB OFICIALES - DBI 406714 - CALLE E. PALACIOS NRO. 170 URB. LAS MERCEDES (PIURA - PIURA - PIURA)",
+      "detalle": "Correo enviado",
+      "referencia": "COOPERATIVA DE AHORRO Y CREDITO DE SUB OFICIALES"
+    },
+    {
+      "id": "2026-12-11T05:39:47-05:00-correo_masiva-MINISTERIO DE TRANSPORTES Y COMUNICACION",
+      "tipo": "correo_masiva",
+      "fecha_hora": "2026-12-11T05:39:47-05:00",
+      "cantidad": 1,
+      "asunto": "MONITOREO | STATUS: SERVICE DOWN | MTC - DBA - S465641 - ECER CUSCO",
+      "detalle": "Correo enviado",
+      "referencia": "MINISTERIO DE TRANSPORTES Y COMUNICACION"
+    },
+    {
+      "id": "2026-12-11T05:40:28-05:00-correo_masiva-SENATI",
+      "tipo": "correo_masiva",
+      "fecha_hora": "2026-12-11T05:40:28-05:00",
+      "cantidad": 1,
+      "asunto": "MONITOREO | STATUS: SERVICE DOWN | SENATI - DBI - S448805 - AVENIDA PEDRO VILCAPASA NRO. 305 (WANCHAQ - CUSCO - CUSCO)",
+      "detalle": "Correo enviado",
+      "referencia": "SENATI"
+    },
+    {
+      "id": "2026-12-11T05:40:54-05:00-masiva-masivo",
+      "tipo": "masiva",
+      "fecha_hora": "2026-12-11T05:40:54-05:00",
+      "cantidad": 1,
+      "asunto": "MTC - DBA - S465641 - ECER CUSCO\nSENATI - DBI - S448805 - AVENIDA PEDRO VILCAPASA NRO. 305 (WANCHAQ - CUSCO - CUSCO)\nSERVIC NAC DE ADIESTRAM EN TRABAJ INDUST - DBA - S412082 - CUSCO\n",
+      "detalle": "Evento masivo enviado por WhatsApp",
+      "referencia": "masivo"
+    },
+    {
+      "id": "2026-12-11T05:41:19-05:00-whatsapp-MINISTERIO DE TRANSPORTES Y COMUNICACION",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-11T05:41:19-05:00",
+      "cantidad": 1,
+      "asunto": "@cibertics.pe",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "MINISTERIO DE TRANSPORTES Y COMUNICACION"
+    },
+    {
+      "id": "2026-12-11T05:41:33-05:00-whatsapp-MINISTERIO DE TRANSPORTES Y COMUNICACION",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-11T05:41:33-05:00",
+      "cantidad": 1,
+      "asunto": "+51 975 463 188",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "MINISTERIO DE TRANSPORTES Y COMUNICACION"
+    },
+    {
+      "id": "2026-12-11T05:42:00-05:00-whatsapp-SENATI",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-11T05:42:00-05:00",
+      "cantidad": 1,
+      "asunto": "+51 975 499 893",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "SENATI"
+    },
+    {
+      "id": "2026-12-11T05:42:13-05:00-whatsapp-SENATI",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-11T05:42:13-05:00",
+      "cantidad": 1,
+      "asunto": "+51 988 074 192",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "SENATI"
+    },
+    {
+      "id": "2026-12-11T05:45:10-05:00-correo_individual-GLOBAL CROSSING",
+      "tipo": "correo_individual",
+      "fecha_hora": "2026-12-11T05:45:10-05:00",
+      "cantidad": 1,
+      "asunto": "MONITOREO | STATUS: SERVICE DOWN | GLOBAL CROSSING - DBA - S470167-S470168",
+      "detalle": "Correo enviado",
+      "referencia": "GLOBAL CROSSING"
+    },
+    {
+      "id": "2026-12-11T05:48:18-05:00-correo_individual-SENCICO",
+      "tipo": "correo_individual",
+      "fecha_hora": "2026-12-11T05:48:18-05:00",
+      "cantidad": 1,
+      "asunto": "MONITOREO | STATUS: SERVICE DOWN | SENCICO - CUSCO [PRINCIPAL] - S411422",
+      "detalle": "Correo enviado",
+      "referencia": "SENCICO"
+    },
+    {
+      "id": "2026-12-11T05:51:16-05:00-correo_masiva-SENCICO",
+      "tipo": "correo_masiva",
+      "fecha_hora": "2026-12-11T05:51:16-05:00",
+      "cantidad": 1,
+      "asunto": "MONITOREO | STATUS: SERVICE DOWN | SENCICO - CUSCO [RESPALDO] - S411423",
+      "detalle": "Correo enviado",
+      "referencia": "SENCICO"
+    },
+    {
+      "id": "2026-12-11T05:51:54-05:00-correo_masiva-SENCICO",
+      "tipo": "correo_masiva",
+      "fecha_hora": "2026-12-11T05:51:54-05:00",
+      "cantidad": 1,
+      "asunto": "MONITOREO | STATUS: SERVICE DOWN | SW SENCICO - CUSCO [PRINCIPAL] - S411422",
+      "detalle": "Correo enviado",
+      "referencia": "SENCICO"
+    },
+    {
+      "id": "2026-12-11T05:52:20-05:00-masiva-masivo",
+      "tipo": "masiva",
+      "fecha_hora": "2026-12-11T05:52:20-05:00",
+      "cantidad": 1,
+      "asunto": "SENCICO - CUSCO [RESPALDO] - S411423\nSW SENCICO - CUSCO [PRINCIPAL] - S411422\n",
+      "detalle": "Evento masivo enviado por WhatsApp",
+      "referencia": "masivo"
+    },
+    {
+      "id": "2026-12-11T05:53:59-05:00-correo_individual-SENCICO",
+      "tipo": "correo_individual",
+      "fecha_hora": "2026-12-11T05:53:59-05:00",
+      "cantidad": 1,
+      "asunto": "MONITOREO | STATUS: SERVICE DOWN | SW SENCICO - CUSCO [RESPALDO] - S411423",
+      "detalle": "Correo enviado",
+      "referencia": "SENCICO"
+    },
+    {
+      "id": "2026-12-11T06:08:59-05:00-correo_individual-HIPERMERCADOS TOTTUS",
+      "tipo": "correo_individual",
+      "fecha_hora": "2026-12-11T06:08:59-05:00",
+      "cantidad": 1,
+      "asunto": "MONITOREO | STATUS: SERVICE DOWN | HIPERMERCADOS TOTTUS - S476908 - DBA - SEDE: 315 - PIURA - AVENIDA ANDRES AVELINO CÁCERES NRO. S/N URB. MIRAFLORES (CASTILLA - PIURA - PIURA)",
+      "detalle": "Correo enviado",
+      "referencia": "HIPERMERCADOS TOTTUS"
+    },
+    {
+      "id": "2026-12-11T06:09:27-05:00-whatsapp-HIPERMERCADOS TOTTUS",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-11T06:09:27-05:00",
+      "cantidad": 1,
+      "asunto": "+51 980 481 954",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "HIPERMERCADOS TOTTUS"
+    },
+    {
+      "id": "2026-12-11T08:27:50-05:00-correo_individual-HIPERMERCADOS TOTTUS",
+      "tipo": "correo_individual",
+      "fecha_hora": "2026-12-11T08:27:50-05:00",
+      "cantidad": 1,
+      "asunto": "MONITOREO | STATUS: SERVICE DOWN | HIPERMERCADOS TOTTUS S.A - DBA - S484537",
+      "detalle": "Correo enviado",
+      "referencia": "HIPERMERCADOS TOTTUS"
+    },
+    {
+      "id": "2026-12-11T08:28:26-05:00-whatsapp-HIPERMERCADOS TOTTUS",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-11T08:28:26-05:00",
+      "cantidad": 1,
+      "asunto": "+51 980 481 954",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "HIPERMERCADOS TOTTUS"
+    },
+    {
+      "id": "2026-12-11T10:11:51-05:00-correo_individual-THERANET EIRL",
+      "tipo": "correo_individual",
+      "fecha_hora": "2026-12-11T10:11:51-05:00",
+      "cantidad": 1,
+      "asunto": "MONITOREO | STATUS: SERVICE DOWN | THERANET EIRL - DBI - S420868",
+      "detalle": "Correo enviado",
+      "referencia": "THERANET EIRL"
+    },
+    {
+      "id": "2026-12-11T10:12:19-05:00-whatsapp-THERANET EIRL",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-11T10:12:19-05:00",
+      "cantidad": 1,
+      "asunto": "@Anakincez",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "THERANET EIRL"
+    },
+    {
+      "id": "2026-12-11T10:36:14-05:00-correo_masiva-ORANGE",
+      "tipo": "correo_masiva",
+      "fecha_hora": "2026-12-11T10:36:14-05:00",
+      "cantidad": 1,
+      "asunto": "MONITOREO | STATUS: SERVICE DOWN | ORANGE - DBI - S391123 - CID168660",
+      "detalle": "Correo enviado",
+      "referencia": "ORANGE"
+    },
+    {
+      "id": "2026-12-11T10:37:15-05:00-correo_masiva-ORANGE",
+      "tipo": "correo_masiva",
+      "fecha_hora": "2026-12-11T10:37:15-05:00",
+      "cantidad": 1,
+      "asunto": "MONITOREO | STATUS: SERVICE DOWN | ORANGE - DBI - S391122 - CID168659",
+      "detalle": "Correo enviado",
+      "referencia": "ORANGE"
+    },
+    {
+      "id": "2026-12-11T10:37:59-05:00-correo_masiva-SPSA",
+      "tipo": "correo_masiva",
+      "fecha_hora": "2026-12-11T10:37:59-05:00",
+      "cantidad": 1,
+      "asunto": "MONITOREO | STATUS: SERVICE DOWN | HPSA - DBA - S385624",
+      "detalle": "Correo enviado",
+      "referencia": "SPSA"
+    },
+    {
+      "id": "2026-12-11T11:01:25-05:00-masiva-masivo",
+      "tipo": "masiva",
+      "fecha_hora": "2026-12-11T11:01:25-05:00",
+      "cantidad": 1,
+      "asunto": "ORANGE - DBI - S391123 - CID168660\nORANGE - DBI - S391122 - CID168659\nHPSA - DBA - S385624\n",
+      "detalle": "Evento masivo enviado por WhatsApp",
+      "referencia": "masivo"
+    },
+    {
+      "id": "2026-12-11T11:04:56-05:00-whatsapp-SPSA",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-11T11:04:56-05:00",
+      "cantidad": 1,
+      "asunto": "Jhonny Llanos",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "SPSA"
+    },
+    {
+      "id": "2026-12-11T11:05:08-05:00-whatsapp-SPSA",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-11T11:05:08-05:00",
+      "cantidad": 1,
+      "asunto": "Daniel Llanos",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "SPSA"
+    },
+    {
+      "id": "2026-12-11T11:05:20-05:00-whatsapp-SPSA",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-11T11:05:20-05:00",
+      "cantidad": 1,
+      "asunto": "+51 919 545 412",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "SPSA"
+    },
+    {
+      "id": "2026-12-11T13:05:49-05:00-correo_individual-COMPAÑIA HARD DISCOUNT S.A.C.",
+      "tipo": "correo_individual",
+      "fecha_hora": "2026-12-11T13:05:49-05:00",
+      "cantidad": 1,
+      "asunto": "MONITOREO | STATUS: SERVICE DOWN | COMPANIA HARD DISCOUNT S.A.C. - DBA - S453251",
+      "detalle": "Correo enviado",
+      "referencia": "COMPAÑIA HARD DISCOUNT S.A.C."
+    },
+    {
+      "id": "2026-12-11T13:06:12-05:00-whatsapp-COMPAÑIA HARD DISCOUNT S.A.C.",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-11T13:06:12-05:00",
+      "cantidad": 1,
+      "asunto": "Jhonny Llanos",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "COMPAÑIA HARD DISCOUNT S.A.C."
+    },
+    {
+      "id": "2026-12-11T13:06:25-05:00-whatsapp-COMPAÑIA HARD DISCOUNT S.A.C.",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-11T13:06:25-05:00",
+      "cantidad": 1,
+      "asunto": "Daniel Llanos",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "COMPAÑIA HARD DISCOUNT S.A.C."
+    },
+    {
+      "id": "2026-12-11T13:06:37-05:00-whatsapp-COMPAÑIA HARD DISCOUNT S.A.C.",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-11T13:06:37-05:00",
+      "cantidad": 1,
+      "asunto": "+51 919 545 412",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "COMPAÑIA HARD DISCOUNT S.A.C."
+    },
+    {
+      "id": "2026-12-11T13:33:09-05:00-correo_masiva-SPSA",
+      "tipo": "correo_masiva",
+      "fecha_hora": "2026-12-11T13:33:09-05:00",
+      "cantidad": 1,
+      "asunto": "MONITOREO | STATUS: SERVICE DOWN | SPSA - DBA - S414042 - MASS_ESTRELLA_DE_PRO",
+      "detalle": "Correo enviado",
+      "referencia": "SPSA"
+    },
+    {
+      "id": "2026-12-11T13:33:57-05:00-correo_masiva-MINISTERIO DE ECONOMIA Y FINANZAS - MEF",
+      "tipo": "correo_masiva",
+      "fecha_hora": "2026-12-11T13:33:57-05:00",
+      "cantidad": 1,
+      "asunto": "MONITOREO | STATUS: SERVICE DOWN | S486950 - DBA - CONECTAMEF_CUSCO_PRINCIPAL",
+      "detalle": "Correo enviado",
+      "referencia": "MINISTERIO DE ECONOMIA Y FINANZAS - MEF"
+    },
+    {
+      "id": "2026-12-11T13:34:20-05:00-masiva-masivo",
+      "tipo": "masiva",
+      "fecha_hora": "2026-12-11T13:34:20-05:00",
+      "cantidad": 1,
+      "asunto": "SPSA - DBA - S414042 - MASS_ESTRELLA_DE_PRO\nS486950 - DBA - CONECTAMEF_CUSCO_PRINCIPAL\n",
+      "detalle": "Evento masivo enviado por WhatsApp",
+      "referencia": "masivo"
+    },
+    {
+      "id": "2026-12-11T13:34:37-05:00-whatsapp-SPSA",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-11T13:34:37-05:00",
+      "cantidad": 1,
+      "asunto": "Jhonny Llanos",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "SPSA"
+    },
+    {
+      "id": "2026-12-11T13:34:48-05:00-whatsapp-SPSA",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-11T13:34:48-05:00",
+      "cantidad": 1,
+      "asunto": "Daniel Llanos",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "SPSA"
+    },
+    {
+      "id": "2026-12-11T13:35:00-05:00-whatsapp-SPSA",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-11T13:35:00-05:00",
+      "cantidad": 1,
+      "asunto": "+51 919 545 412",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "SPSA"
+    },
+    {
+      "id": "2026-12-11T13:35:38-05:00-whatsapp-MINISTERIO DE ECONOMIA Y FINANZAS - MEF",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-11T13:35:38-05:00",
+      "cantidad": 1,
+      "asunto": "@sulises300",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "MINISTERIO DE ECONOMIA Y FINANZAS - MEF"
+    },
+    {
+      "id": "2026-12-11T13:35:50-05:00-whatsapp-MINISTERIO DE ECONOMIA Y FINANZAS - MEF",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-11T13:35:50-05:00",
+      "cantidad": 1,
+      "asunto": "@JuanRojasS89",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "MINISTERIO DE ECONOMIA Y FINANZAS - MEF"
+    },
+    {
+      "id": "2026-12-11T13:36:01-05:00-whatsapp-MINISTERIO DE ECONOMIA Y FINANZAS - MEF",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-11T13:36:01-05:00",
+      "cantidad": 1,
+      "asunto": "+51 989 854 373",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "MINISTERIO DE ECONOMIA Y FINANZAS - MEF"
+    },
+    {
+      "id": "2026-12-11T14:44:51-05:00-correo_individual-COMPAÑIA HARD DISCOUNT S.A.C.",
+      "tipo": "correo_individual",
+      "fecha_hora": "2026-12-11T14:44:51-05:00",
+      "cantidad": 1,
+      "asunto": "MONITOREO | STATUS: SERVICE DOWN | COMPAÑIA HARD DISCOUNT S.A.C-DBA-S488869",
+      "detalle": "Correo enviado",
+      "referencia": "COMPAÑIA HARD DISCOUNT S.A.C."
+    },
+    {
+      "id": "2026-12-11T14:45:11-05:00-whatsapp-COMPAÑIA HARD DISCOUNT S.A.C.",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-11T14:45:11-05:00",
+      "cantidad": 1,
+      "asunto": "Jhonny Llanos",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "COMPAÑIA HARD DISCOUNT S.A.C."
+    },
+    {
+      "id": "2026-12-11T14:45:24-05:00-whatsapp-COMPAÑIA HARD DISCOUNT S.A.C.",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-11T14:45:24-05:00",
+      "cantidad": 1,
+      "asunto": "Daniel Llanos",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "COMPAÑIA HARD DISCOUNT S.A.C."
+    },
+    {
+      "id": "2026-12-11T14:45:37-05:00-whatsapp-COMPAÑIA HARD DISCOUNT S.A.C.",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-11T14:45:37-05:00",
+      "cantidad": 1,
+      "asunto": "+51 919 545 412",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "COMPAÑIA HARD DISCOUNT S.A.C."
+    },
+    {
+      "id": "2026-12-11T16:22:00-05:00-correo_individual-UNIVERSIDAD CESAR VALLEJO UCV",
+      "tipo": "correo_individual",
+      "fecha_hora": "2026-12-11T16:22:00-05:00",
+      "cantidad": 1,
+      "asunto": "MONITOREO | STATUS: SERVICE DOWN | S486044-UCV-Lima Centro",
+      "detalle": "Correo enviado",
+      "referencia": "UNIVERSIDAD CESAR VALLEJO UCV"
+    },
+    {
+      "id": "2026-12-11T16:22:26-05:00-whatsapp-UNIVERSIDAD CESAR VALLEJO UCV",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-11T16:22:26-05:00",
+      "cantidad": 1,
+      "asunto": "@emerscroll",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "UNIVERSIDAD CESAR VALLEJO UCV"
+    },
+    {
+      "id": "2026-12-11T16:24:51-05:00-correo_individual-SPSA",
+      "tipo": "correo_individual",
+      "fecha_hora": "2026-12-11T16:24:51-05:00",
+      "cantidad": 1,
+      "asunto": "MONITOREO | STATUS: SERVICE DOWN | SPSA - DBA - S414155 - MASS_NICOLINI_2",
+      "detalle": "Correo enviado",
+      "referencia": "SPSA"
+    },
+    {
+      "id": "2026-12-11T16:25:18-05:00-whatsapp-SPSA",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-11T16:25:18-05:00",
+      "cantidad": 1,
+      "asunto": "Jhonny Llanos",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "SPSA"
+    },
+    {
+      "id": "2026-12-11T16:25:32-05:00-whatsapp-SPSA",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-11T16:25:32-05:00",
+      "cantidad": 1,
+      "asunto": "Daniel Llanos",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "SPSA"
+    },
+    {
+      "id": "2026-12-11T16:25:46-05:00-whatsapp-SPSA",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-11T16:25:46-05:00",
+      "cantidad": 1,
+      "asunto": "+51 919 545 412",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "SPSA"
+    },
+    {
+      "id": "2026-12-11T17:21:56-05:00-correo_individual-MINISTERIO DE TRANSPORTES Y COMUNICACION",
+      "tipo": "correo_individual",
+      "fecha_hora": "2026-12-11T17:21:56-05:00",
+      "cantidad": 1,
+      "asunto": "MONITOREO | STATUS: SERVICE DOWN | MTC - DBA - S465679 - LEONCIO PRADO CHILCA",
+      "detalle": "Correo enviado",
+      "referencia": "MINISTERIO DE TRANSPORTES Y COMUNICACION"
+    },
+    {
+      "id": "2026-12-11T17:22:19-05:00-whatsapp-MINISTERIO DE TRANSPORTES Y COMUNICACION",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-11T17:22:19-05:00",
+      "cantidad": 1,
+      "asunto": "@cibertics.pe",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "MINISTERIO DE TRANSPORTES Y COMUNICACION"
+    },
+    {
+      "id": "2026-12-11T17:22:32-05:00-whatsapp-MINISTERIO DE TRANSPORTES Y COMUNICACION",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-11T17:22:32-05:00",
+      "cantidad": 1,
+      "asunto": "+51 975 463 188",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "MINISTERIO DE TRANSPORTES Y COMUNICACION"
+    },
+    {
+      "id": "2026-12-11T17:36:48-05:00-correo_individual-SERVICIOS DE CALL CENTER DEL PERU S.A.",
+      "tipo": "correo_individual",
+      "fecha_hora": "2026-12-11T17:36:48-05:00",
+      "cantidad": 1,
+      "asunto": "MONITOREO | STATUS: SERVICE DOWN | SCCP - DBA - S429972 - PICHINCHA",
+      "detalle": "Correo enviado",
+      "referencia": "SERVICIOS DE CALL CENTER DEL PERU S.A."
+    },
+    {
+      "id": "2026-12-11T17:37:09-05:00-whatsapp-SERVICIOS DE CALL CENTER DEL PERU S.A.",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-11T17:37:09-05:00",
+      "cantidad": 1,
+      "asunto": "@carlos.pcap",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "SERVICIOS DE CALL CENTER DEL PERU S.A."
+    },
+    {
+      "id": "2026-12-11T17:37:23-05:00-whatsapp-SERVICIOS DE CALL CENTER DEL PERU S.A.",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-11T17:37:23-05:00",
+      "cantidad": 1,
+      "asunto": "@michaelmhc",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "SERVICIOS DE CALL CENTER DEL PERU S.A."
+    },
+    {
+      "id": "2026-12-11T17:37:37-05:00-whatsapp-SERVICIOS DE CALL CENTER DEL PERU S.A.",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-11T17:37:37-05:00",
+      "cantidad": 1,
+      "asunto": "+51 977 343 646",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "SERVICIOS DE CALL CENTER DEL PERU S.A."
+    },
+    {
+      "id": "2026-12-11T17:45:54-05:00-correo_individual-COMPAÑIA HARD DISCOUNT S.A.C.",
+      "tipo": "correo_individual",
+      "fecha_hora": "2026-12-11T17:45:54-05:00",
+      "cantidad": 1,
+      "asunto": "MONITOREO | STATUS: SERVICE DOWN | S446032 - DBA - COMPAÑIA HARD DISCOUNT S.A.C",
+      "detalle": "Correo enviado",
+      "referencia": "COMPAÑIA HARD DISCOUNT S.A.C."
+    },
+    {
+      "id": "2026-12-11T17:46:17-05:00-whatsapp-COMPAÑIA HARD DISCOUNT S.A.C.",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-11T17:46:17-05:00",
+      "cantidad": 1,
+      "asunto": "Jhonny Llanos",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "COMPAÑIA HARD DISCOUNT S.A.C."
+    },
+    {
+      "id": "2026-12-11T17:46:29-05:00-whatsapp-COMPAÑIA HARD DISCOUNT S.A.C.",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-11T17:46:29-05:00",
+      "cantidad": 1,
+      "asunto": "Daniel Llanos",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "COMPAÑIA HARD DISCOUNT S.A.C."
+    },
+    {
+      "id": "2026-12-11T17:46:41-05:00-whatsapp-COMPAÑIA HARD DISCOUNT S.A.C.",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-11T17:46:41-05:00",
+      "cantidad": 1,
+      "asunto": "+51 919 545 412",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "COMPAÑIA HARD DISCOUNT S.A.C."
+    },
+    {
+      "id": "2026-12-11T18:03:57-05:00-correo_individual-ENTEL CHILE",
+      "tipo": "correo_individual",
+      "fecha_hora": "2026-12-11T18:03:57-05:00",
+      "cantidad": 1,
+      "asunto": "MONITOREO | STATUS: SERVICE DOWN | S383076 - DBI - ENTEL PERU S.A - VP",
+      "detalle": "Correo enviado",
+      "referencia": "ENTEL CHILE"
+    },
+    {
+      "id": "2026-12-12T01:28:12-05:00-correo_masiva-FALABELLA TECNOLOGIA PERU S.A.C.",
+      "tipo": "correo_masiva",
+      "fecha_hora": "2026-12-12T01:28:12-05:00",
+      "cantidad": 1,
+      "asunto": "MONITOREO | STATUS: SERVICE DOWN | FALABELLA - DBA - S443236 - MA _PIURA (336679)",
+      "detalle": "Correo enviado",
+      "referencia": "FALABELLA TECNOLOGIA PERU S.A.C."
+    },
+    {
+      "id": "2026-12-12T01:29:01-05:00-correo_masiva-FALABELLA TECNOLOGIA PERU S.A.C.",
+      "tipo": "correo_masiva",
+      "fecha_hora": "2026-12-12T01:29:01-05:00",
+      "cantidad": 1,
+      "asunto": "MONITOREO | STATUS: SERVICE DOWN | FALABELLA - DBA - S443219 - HT_PIURA NORTE_UEN1 (336482)",
+      "detalle": "Correo enviado",
+      "referencia": "FALABELLA TECNOLOGIA PERU S.A.C."
+    },
+    {
+      "id": "2026-12-12T01:29:28-05:00-masiva-masivo",
+      "tipo": "masiva",
+      "fecha_hora": "2026-12-12T01:29:28-05:00",
+      "cantidad": 1,
+      "asunto": "FALABELLA - DBA - S443236 - MA _PIURA (336679)\nFALABELLA - DBA - S443219 - HT_PIURA NORTE_UEN1 (336482)\n",
+      "detalle": "Evento masivo enviado por WhatsApp",
+      "referencia": "masivo"
+    },
+    {
+      "id": "2026-12-12T01:29:54-05:00-whatsapp-FALABELLA TECNOLOGIA PERU S.A.C.",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-12T01:29:54-05:00",
+      "cantidad": 1,
+      "asunto": "@rotch98",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "FALABELLA TECNOLOGIA PERU S.A.C."
+    },
+    {
+      "id": "2026-12-12T01:30:27-05:00-whatsapp-FALABELLA TECNOLOGIA PERU S.A.C.",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-12T01:30:27-05:00",
+      "cantidad": 1,
+      "asunto": "+51 954 634 684",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "FALABELLA TECNOLOGIA PERU S.A.C."
+    },
+    {
+      "id": "2026-12-12T01:30:53-05:00-whatsapp-FALABELLA TECNOLOGIA PERU S.A.C.",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-12T01:30:53-05:00",
+      "cantidad": 1,
+      "asunto": "@rotch98",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "FALABELLA TECNOLOGIA PERU S.A.C."
+    },
+    {
+      "id": "2026-12-12T01:31:25-05:00-whatsapp-FALABELLA TECNOLOGIA PERU S.A.C.",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-12T01:31:25-05:00",
+      "cantidad": 1,
+      "asunto": "+51 954 634 684",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "FALABELLA TECNOLOGIA PERU S.A.C."
+    },
+    {
+      "id": "2026-12-12T02:05:58-05:00-correo_masiva-IG Networks",
+      "tipo": "correo_masiva",
+      "fecha_hora": "2026-12-12T02:05:58-05:00",
+      "cantidad": 1,
+      "asunto": "MONITOREO | STATUS: SERVICE DOWN | IG NETWORKS - DBA - S440598-S440599 - DATACOM",
+      "detalle": "Correo enviado",
+      "referencia": "IG Networks"
+    },
+    {
+      "id": "2026-12-12T02:06:32-05:00-correo_masiva-DOREL LATAM S.A. SUCURSAL DEL PERU",
+      "tipo": "correo_masiva",
+      "fecha_hora": "2026-12-12T02:06:32-05:00",
+      "cantidad": 1,
+      "asunto": "MONITOREO | STATUS: SERVICE DOWN | S417448 DORELL CAB PRINCIPAL",
+      "detalle": "Correo enviado",
+      "referencia": "DOREL LATAM S.A. SUCURSAL DEL PERU"
+    },
+    {
+      "id": "2026-12-12T02:07:18-05:00-masiva-masivo",
+      "tipo": "masiva",
+      "fecha_hora": "2026-12-12T02:07:18-05:00",
+      "cantidad": 1,
+      "asunto": "IG NETWORKS - DBA - S440598-S440599 - DATACOM\nS417448 DORELL CAB PRINCIPAL\n",
+      "detalle": "Evento masivo enviado por WhatsApp",
+      "referencia": "masivo"
+    },
+    {
+      "id": "2026-12-12T02:14:21-05:00-correo_individual-COMPAÑIA HARD DISCOUNT S.A.C.",
+      "tipo": "correo_individual",
+      "fecha_hora": "2026-12-12T02:14:21-05:00",
+      "cantidad": 1,
+      "asunto": "MONITOREO | STATUS: SERVICE DOWN | COMPANIA HARD DISCOUNT S.A.C. - DBA - S453250",
+      "detalle": "Correo enviado",
+      "referencia": "COMPAÑIA HARD DISCOUNT S.A.C."
+    },
+    {
+      "id": "2026-12-12T02:14:48-05:00-whatsapp-COMPAÑIA HARD DISCOUNT S.A.C.",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-12T02:14:48-05:00",
+      "cantidad": 1,
+      "asunto": "Jhonny Llanos",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "COMPAÑIA HARD DISCOUNT S.A.C."
+    },
+    {
+      "id": "2026-12-12T02:15:03-05:00-whatsapp-COMPAÑIA HARD DISCOUNT S.A.C.",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-12T02:15:03-05:00",
+      "cantidad": 1,
+      "asunto": "Daniel Llanos",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "COMPAÑIA HARD DISCOUNT S.A.C."
+    },
+    {
+      "id": "2026-12-12T02:15:17-05:00-whatsapp-COMPAÑIA HARD DISCOUNT S.A.C.",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-12T02:15:17-05:00",
+      "cantidad": 1,
+      "asunto": "+51 919 545 412",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "COMPAÑIA HARD DISCOUNT S.A.C."
+    },
+    {
+      "id": "2026-12-12T02:17:27-05:00-correo_individual-COMPAÑIA HARD DISCOUNT S.A.C.",
+      "tipo": "correo_individual",
+      "fecha_hora": "2026-12-12T02:17:27-05:00",
+      "cantidad": 1,
+      "asunto": "MONITOREO | STATUS: SERVICE DOWN | COMPANIA HARD DISCOUNT S.A.C. - DBA - S488859",
+      "detalle": "Correo enviado",
+      "referencia": "COMPAÑIA HARD DISCOUNT S.A.C."
+    },
+    {
+      "id": "2026-12-12T02:17:56-05:00-whatsapp-COMPAÑIA HARD DISCOUNT S.A.C.",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-12T02:17:56-05:00",
+      "cantidad": 1,
+      "asunto": "Jhonny Llanos",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "COMPAÑIA HARD DISCOUNT S.A.C."
+    },
+    {
+      "id": "2026-12-12T02:18:12-05:00-whatsapp-COMPAÑIA HARD DISCOUNT S.A.C.",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-12T02:18:12-05:00",
+      "cantidad": 1,
+      "asunto": "Daniel Llanos",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "COMPAÑIA HARD DISCOUNT S.A.C."
+    },
+    {
+      "id": "2026-12-12T02:18:27-05:00-whatsapp-COMPAÑIA HARD DISCOUNT S.A.C.",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-12T02:18:27-05:00",
+      "cantidad": 1,
+      "asunto": "+51 919 545 412",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "COMPAÑIA HARD DISCOUNT S.A.C."
+    },
+    {
+      "id": "2026-12-12T02:29:53-05:00-correo_individual-COMPARTAMOS",
+      "tipo": "correo_individual",
+      "fecha_hora": "2026-12-12T02:29:53-05:00",
+      "cantidad": 1,
+      "asunto": "MONITOREO | STATUS: SERVICE DOWN | COMPARTAMOS - DBA - S368808 - 44_Chimbote",
+      "detalle": "Correo enviado",
+      "referencia": "COMPARTAMOS"
+    },
+    {
+      "id": "2026-12-12T02:30:23-05:00-whatsapp-COMPARTAMOS",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-12T02:30:23-05:00",
+      "cantidad": 1,
+      "asunto": "+51 922 897 744",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "COMPARTAMOS"
+    },
+    {
+      "id": "2026-12-12T02:30:38-05:00-whatsapp-COMPARTAMOS",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-12T02:30:38-05:00",
+      "cantidad": 1,
+      "asunto": "@eshuanm",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "COMPARTAMOS"
+    },
+    {
+      "id": "2026-12-12T02:30:52-05:00-whatsapp-COMPARTAMOS",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-12T02:30:52-05:00",
+      "cantidad": 1,
+      "asunto": "+51 985 047 429",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "COMPARTAMOS"
+    },
+    {
+      "id": "2026-12-12T02:31:08-05:00-whatsapp-COMPARTAMOS",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-12T02:31:08-05:00",
+      "cantidad": 1,
+      "asunto": "+51 944 656 115",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "COMPARTAMOS"
+    },
+    {
+      "id": "2026-12-12T02:31:23-05:00-whatsapp-COMPARTAMOS",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-12T02:31:23-05:00",
+      "cantidad": 1,
+      "asunto": "+51 986 653 901",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "COMPARTAMOS"
+    },
+    {
+      "id": "2026-12-12T02:33:41-05:00-correo_individual-COMPARTAMOS",
+      "tipo": "correo_individual",
+      "fecha_hora": "2026-12-12T02:33:41-05:00",
+      "cantidad": 1,
+      "asunto": "MONITOREO | STATUS: SERVICE DOWN | COMPARTAMOS - DBI - S368807 - 44_Chimbote",
+      "detalle": "Correo enviado",
+      "referencia": "COMPARTAMOS"
+    },
+    {
+      "id": "2026-12-12T02:34:09-05:00-whatsapp-COMPARTAMOS",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-12T02:34:09-05:00",
+      "cantidad": 1,
+      "asunto": "+51 922 897 744",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "COMPARTAMOS"
+    },
+    {
+      "id": "2026-12-12T02:34:24-05:00-whatsapp-COMPARTAMOS",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-12T02:34:24-05:00",
+      "cantidad": 1,
+      "asunto": "@eshuanm",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "COMPARTAMOS"
+    },
+    {
+      "id": "2026-12-12T02:34:38-05:00-whatsapp-COMPARTAMOS",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-12T02:34:38-05:00",
+      "cantidad": 1,
+      "asunto": "+51 985 047 429",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "COMPARTAMOS"
+    },
+    {
+      "id": "2026-12-12T02:34:53-05:00-whatsapp-COMPARTAMOS",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-12T02:34:53-05:00",
+      "cantidad": 1,
+      "asunto": "+51 944 656 115",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "COMPARTAMOS"
+    },
+    {
+      "id": "2026-12-12T02:35:07-05:00-whatsapp-COMPARTAMOS",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-12T02:35:07-05:00",
+      "cantidad": 1,
+      "asunto": "+51 986 653 901",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "COMPARTAMOS"
+    },
+    {
+      "id": "2026-12-12T03:08:08-05:00-correo_masiva-COMPAÑIA HARD DISCOUNT S.A.C.",
+      "tipo": "correo_masiva",
+      "fecha_hora": "2026-12-12T03:08:08-05:00",
+      "cantidad": 1,
+      "asunto": "MONITOREO | STATUS: SERVICE DOWN | COMPAÑIA HARD DISCOUNT S.A.C. - DBA - S467457",
+      "detalle": "Correo enviado",
+      "referencia": "COMPAÑIA HARD DISCOUNT S.A.C."
+    },
+    {
+      "id": "2026-12-12T03:08:53-05:00-correo_masiva-COMPAÑIA HARD DISCOUNT S.A.C.",
+      "tipo": "correo_masiva",
+      "fecha_hora": "2026-12-12T03:08:53-05:00",
+      "cantidad": 1,
+      "asunto": "MONITOREO | STATUS: SERVICE DOWN | COMPAÑIA HARD DISCOUNT S.A.C. - DBA - S433633",
+      "detalle": "Correo enviado",
+      "referencia": "COMPAÑIA HARD DISCOUNT S.A.C."
+    },
+    {
+      "id": "2026-12-12T03:09:18-05:00-masiva-masivo",
+      "tipo": "masiva",
+      "fecha_hora": "2026-12-12T03:09:18-05:00",
+      "cantidad": 1,
+      "asunto": "COMPAÑIA HARD DISCOUNT S.A.C. - DBA - S467457\nCOMPAÑIA HARD DISCOUNT S.A.C. - DBA - S433633\n",
+      "detalle": "Evento masivo enviado por WhatsApp",
+      "referencia": "masivo"
+    },
+    {
+      "id": "2026-12-12T03:09:42-05:00-whatsapp-COMPAÑIA HARD DISCOUNT S.A.C.",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-12T03:09:42-05:00",
+      "cantidad": 1,
+      "asunto": "Jhonny Llanos",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "COMPAÑIA HARD DISCOUNT S.A.C."
+    },
+    {
+      "id": "2026-12-12T03:09:55-05:00-whatsapp-COMPAÑIA HARD DISCOUNT S.A.C.",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-12T03:09:55-05:00",
+      "cantidad": 1,
+      "asunto": "Daniel Llanos",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "COMPAÑIA HARD DISCOUNT S.A.C."
+    },
+    {
+      "id": "2026-12-12T03:10:07-05:00-whatsapp-COMPAÑIA HARD DISCOUNT S.A.C.",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-12T03:10:07-05:00",
+      "cantidad": 1,
+      "asunto": "+51 919 545 412",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "COMPAÑIA HARD DISCOUNT S.A.C."
+    },
+    {
+      "id": "2026-12-12T03:10:40-05:00-whatsapp-COMPAÑIA HARD DISCOUNT S.A.C.",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-12T03:10:40-05:00",
+      "cantidad": 1,
+      "asunto": "Jhonny Llanos",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "COMPAÑIA HARD DISCOUNT S.A.C."
+    },
+    {
+      "id": "2026-12-12T03:10:53-05:00-whatsapp-COMPAÑIA HARD DISCOUNT S.A.C.",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-12T03:10:53-05:00",
+      "cantidad": 1,
+      "asunto": "Daniel Llanos",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "COMPAÑIA HARD DISCOUNT S.A.C."
+    },
+    {
+      "id": "2026-12-12T03:11:05-05:00-whatsapp-COMPAÑIA HARD DISCOUNT S.A.C.",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-12T03:11:05-05:00",
+      "cantidad": 1,
+      "asunto": "+51 919 545 412",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "COMPAÑIA HARD DISCOUNT S.A.C."
+    },
+    {
+      "id": "2026-12-12T11:26:53-05:00-correo_individual-MINISTERIO DE TRANSPORTES Y COMUNICACION",
+      "tipo": "correo_individual",
+      "fecha_hora": "2026-12-12T11:26:53-05:00",
+      "cantidad": 1,
+      "asunto": "MONITOREO | STATUS: SERVICE DOWN | MTC - DBA - S465679 - LEONCIO PRADO CHILCA",
+      "detalle": "Correo enviado",
+      "referencia": "MINISTERIO DE TRANSPORTES Y COMUNICACION"
+    },
+    {
+      "id": "2026-12-12T11:27:16-05:00-whatsapp-MINISTERIO DE TRANSPORTES Y COMUNICACION",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-12T11:27:16-05:00",
+      "cantidad": 1,
+      "asunto": "@cibertics.pe",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "MINISTERIO DE TRANSPORTES Y COMUNICACION"
+    },
+    {
+      "id": "2026-12-12T11:27:29-05:00-whatsapp-MINISTERIO DE TRANSPORTES Y COMUNICACION",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-12T11:27:29-05:00",
+      "cantidad": 1,
+      "asunto": "+51 975 463 188",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "MINISTERIO DE TRANSPORTES Y COMUNICACION"
+    },
+    {
+      "id": "2026-12-12T11:33:16-05:00-correo_individual-ORANGE",
+      "tipo": "correo_individual",
+      "fecha_hora": "2026-12-12T11:33:16-05:00",
+      "cantidad": 1,
+      "asunto": "MONITOREO | STATUS: SERVICE DOWN | ORANGE - DBI - S419225 - DSM-PPIU015",
+      "detalle": "Correo enviado",
+      "referencia": "ORANGE"
+    },
+    {
+      "id": "2026-12-12T12:50:52-05:00-correo_individual-COMPAÑIA HARD DISCOUNT S.A.C.",
+      "tipo": "correo_individual",
+      "fecha_hora": "2026-12-12T12:50:52-05:00",
+      "cantidad": 1,
+      "asunto": "MONITOREO | STATUS: SERVICE DOWN | COMPAÑIA HARD DISCOUNT S.A.C. - DBA - S430052",
+      "detalle": "Correo enviado",
+      "referencia": "COMPAÑIA HARD DISCOUNT S.A.C."
+    },
+    {
+      "id": "2026-12-12T12:51:16-05:00-whatsapp-COMPAÑIA HARD DISCOUNT S.A.C.",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-12T12:51:16-05:00",
+      "cantidad": 1,
+      "asunto": "Jhonny Llanos",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "COMPAÑIA HARD DISCOUNT S.A.C."
+    },
+    {
+      "id": "2026-12-12T12:51:29-05:00-whatsapp-COMPAÑIA HARD DISCOUNT S.A.C.",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-12T12:51:29-05:00",
+      "cantidad": 1,
+      "asunto": "Daniel Llanos",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "COMPAÑIA HARD DISCOUNT S.A.C."
+    },
+    {
+      "id": "2026-12-12T12:51:41-05:00-whatsapp-COMPAÑIA HARD DISCOUNT S.A.C.",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-12T12:51:41-05:00",
+      "cantidad": 1,
+      "asunto": "+51 919 545 412",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "COMPAÑIA HARD DISCOUNT S.A.C."
+    },
+    {
+      "id": "2026-12-12T13:00:23-05:00-correo_masiva-MINISTERIO DE ECONOMIA Y FINANZAS - MEF",
+      "tipo": "correo_masiva",
+      "fecha_hora": "2026-12-12T13:00:23-05:00",
+      "cantidad": 1,
+      "asunto": "MONITOREO | STATUS: SERVICE DOWN | S486941 - DBA - CONECTAMEF_TARAPOTO_RESPALDO",
+      "detalle": "Correo enviado",
+      "referencia": "MINISTERIO DE ECONOMIA Y FINANZAS - MEF"
+    },
+    {
+      "id": "2026-12-12T13:01:12-05:00-correo_masiva-MINISTERIO DE ECONOMIA Y FINANZAS - MEF",
+      "tipo": "correo_masiva",
+      "fecha_hora": "2026-12-12T13:01:12-05:00",
+      "cantidad": 1,
+      "asunto": "MONITOREO | STATUS: SERVICE DOWN | S486940 - DBA - CONECTAMEF_TARAPOTO_PRINCIPAL",
+      "detalle": "Correo enviado",
+      "referencia": "MINISTERIO DE ECONOMIA Y FINANZAS - MEF"
+    },
+    {
+      "id": "2026-12-12T21:04:41-05:00-correo_masiva-SENCICO",
+      "tipo": "correo_masiva",
+      "fecha_hora": "2026-12-12T21:04:41-05:00",
+      "cantidad": 1,
+      "asunto": "MONITOREO | STATUS: SERVICE DOWN | SENCICO - AREQUIPA - GRAU [RESPALDO] - S411429",
+      "detalle": "Correo enviado",
+      "referencia": "SENCICO"
+    },
+    {
+      "id": "2026-12-12T21:05:21-05:00-correo_masiva-SENCICO",
+      "tipo": "correo_masiva",
+      "fecha_hora": "2026-12-12T21:05:21-05:00",
+      "cantidad": 1,
+      "asunto": "MONITOREO | STATUS: SERVICE DOWN | SW SENCICO - AREQUIPA - GRAU [PRINCIPAL] - S411428",
+      "detalle": "Correo enviado",
+      "referencia": "SENCICO"
+    },
+    {
+      "id": "2026-12-12T21:05:59-05:00-correo_masiva-SENCICO",
+      "tipo": "correo_masiva",
+      "fecha_hora": "2026-12-12T21:05:59-05:00",
+      "cantidad": 1,
+      "asunto": "MONITOREO | STATUS: SERVICE DOWN | SENCICO - AREQUIPA - GRAU [PRINCIPAL] - S411428",
+      "detalle": "Correo enviado",
+      "referencia": "SENCICO"
+    },
+    {
+      "id": "2026-12-12T21:06:24-05:00-masiva-masivo",
+      "tipo": "masiva",
+      "fecha_hora": "2026-12-12T21:06:24-05:00",
+      "cantidad": 1,
+      "asunto": "SENCICO - AREQUIPA - GRAU [RESPALDO] - S411429\nSW SENCICO - AREQUIPA - GRAU [PRINCIPAL] - S411428\nSENCICO - AREQUIPA - GRAU [PRINCIPAL] - S411428\n",
+      "detalle": "Evento masivo enviado por WhatsApp",
+      "referencia": "masivo"
+    },
+    {
+      "id": "2026-12-12T21:07:44-05:00-correo_individual-SENCICO",
+      "tipo": "correo_individual",
+      "fecha_hora": "2026-12-12T21:07:44-05:00",
+      "cantidad": 1,
+      "asunto": "MONITOREO | STATUS: SERVICE DOWN | SW SENCICO - AREQUIPA - GRAU [RESPALDO] - S411429",
+      "detalle": "Correo enviado",
+      "referencia": "SENCICO"
+    },
+    {
+      "id": "2026-12-12T21:46:21-05:00-correo_masiva-TIENDAS DEL MEJORAMIENTO DEL HOGAR S.A.",
+      "tipo": "correo_masiva",
+      "fecha_hora": "2026-12-12T21:46:21-05:00",
+      "cantidad": 1,
+      "asunto": "MONITOREO | STATUS: SERVICE DOWN | Huancayo - S420759 - TIENDAS DEL MEJORAMIENTO DEL HOGAR",
+      "detalle": "Correo enviado",
+      "referencia": "TIENDAS DEL MEJORAMIENTO DEL HOGAR S.A."
+    },
+    {
+      "id": "2026-12-12T21:47:03-05:00-correo_masiva-COMPAÑIA HARD DISCOUNT S.A.C.",
+      "tipo": "correo_masiva",
+      "fecha_hora": "2026-12-12T21:47:03-05:00",
+      "cantidad": 1,
+      "asunto": "MONITOREO | STATUS: SERVICE DOWN | S449548 - S488850- DBA COMPANIA HARD DISCOUNT",
+      "detalle": "Correo enviado",
+      "referencia": "COMPAÑIA HARD DISCOUNT S.A.C."
+    },
+    {
+      "id": "2026-12-12T21:47:25-05:00-masiva-masivo",
+      "tipo": "masiva",
+      "fecha_hora": "2026-12-12T21:47:25-05:00",
+      "cantidad": 1,
+      "asunto": "Huancayo - S420759 - TIENDAS DEL MEJORAMIENTO DEL HOGAR\nS449548 - S488850- DBA COMPANIA HARD DISCOUNT\n",
+      "detalle": "Evento masivo enviado por WhatsApp",
+      "referencia": "masivo"
+    },
+    {
+      "id": "2026-12-12T21:47:57-05:00-whatsapp-TIENDAS DEL MEJORAMIENTO DEL HOGAR S.A.",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-12T21:47:57-05:00",
+      "cantidad": 1,
+      "asunto": "@a.leguia",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "TIENDAS DEL MEJORAMIENTO DEL HOGAR S.A."
+    },
+    {
+      "id": "2026-12-12T21:48:23-05:00-whatsapp-COMPAÑIA HARD DISCOUNT S.A.C.",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-12T21:48:23-05:00",
+      "cantidad": 1,
+      "asunto": "Jhonny Llanos",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "COMPAÑIA HARD DISCOUNT S.A.C."
+    },
+    {
+      "id": "2026-12-12T21:48:34-05:00-whatsapp-COMPAÑIA HARD DISCOUNT S.A.C.",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-12T21:48:34-05:00",
+      "cantidad": 1,
+      "asunto": "Daniel Llanos",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "COMPAÑIA HARD DISCOUNT S.A.C."
+    },
+    {
+      "id": "2026-12-12T21:48:45-05:00-whatsapp-COMPAÑIA HARD DISCOUNT S.A.C.",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-12T21:48:45-05:00",
+      "cantidad": 1,
+      "asunto": "+51 919 545 412",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "COMPAÑIA HARD DISCOUNT S.A.C."
+    },
+    {
+      "id": "2026-12-12T22:13:46-05:00-correo_individual-LA TINKA S.A.",
+      "tipo": "correo_individual",
+      "fecha_hora": "2026-12-12T22:13:46-05:00",
+      "cantidad": 1,
+      "asunto": "MONITOREO | STATUS: SERVICE DOWN | LA TINKA - DBI - S391728 - SAN JUAN DE LURIGANCHO",
+      "detalle": "Correo enviado",
+      "referencia": "LA TINKA S.A."
+    },
+    {
+      "id": "2026-12-12T22:14:22-05:00-whatsapp-LA TINKA S.A.",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-12T22:14:22-05:00",
+      "cantidad": 1,
+      "asunto": "+51 926 914 797",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "LA TINKA S.A."
+    },
+    {
+      "id": "2026-12-12T22:47:07-05:00-correo_individual-GTD PERÚ S.A",
+      "tipo": "correo_individual",
+      "fecha_hora": "2026-12-12T22:47:07-05:00",
+      "cantidad": 1,
+      "asunto": "MONITOREO | STATUS: SERVICE DOWN | GTD PERÚ S.A-20421780472-DBA-S468712-S468713",
+      "detalle": "Correo enviado",
+      "referencia": "GTD PERÚ S.A"
+    },
+    {
+      "id": "2026-12-12T22:47:29-05:00-whatsapp-GTD PERÚ S.A",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-12T22:47:29-05:00",
+      "cantidad": 1,
+      "asunto": "+51 943 892 796",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "GTD PERÚ S.A"
+    },
+    {
+      "id": "2026-12-12T22:47:54-05:00-whatsapp-GTD PERÚ S.A",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-12T22:47:54-05:00",
+      "cantidad": 1,
+      "asunto": "+51 972 030 724",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "GTD PERÚ S.A"
+    },
+    {
+      "id": "2026-12-12T22:48:07-05:00-whatsapp-GTD PERÚ S.A",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-12T22:48:07-05:00",
+      "cantidad": 1,
+      "asunto": "@ezagazeta",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "GTD PERÚ S.A"
+    },
+    {
+      "id": "2026-12-13T00:08:06-05:00-correo_individual-UNIVERSIDAD CESAR VALLEJO UCV",
+      "tipo": "correo_individual",
+      "fecha_hora": "2026-12-13T00:08:06-05:00",
+      "cantidad": 1,
+      "asunto": "MONITOREO | STATUS: SERVICE DOWN | S486044-UCV-Lima Centro",
+      "detalle": "Correo enviado",
+      "referencia": "UNIVERSIDAD CESAR VALLEJO UCV"
+    },
+    {
+      "id": "2026-12-13T00:08:29-05:00-whatsapp-UNIVERSIDAD CESAR VALLEJO UCV",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-13T00:08:29-05:00",
+      "cantidad": 1,
+      "asunto": "@emerscroll",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "UNIVERSIDAD CESAR VALLEJO UCV"
+    },
+    {
+      "id": "2026-12-13T02:28:55-05:00-correo_individual-SUPERINTENDENCIA NACIONAL DE ADUANAS Y DE ADMINISTRACION TRIBUTARIA - SUNAT",
+      "tipo": "correo_individual",
+      "fecha_hora": "2026-12-13T02:28:55-05:00",
+      "cantidad": 1,
+      "asunto": "MONITOREO | STATUS: SERVICE DOWN | SUNAT - DBI - S489513 - TACNA - BACKUP",
+      "detalle": "Correo enviado",
+      "referencia": "SUPERINTENDENCIA NACIONAL DE ADUANAS Y DE ADMINISTRACION TRIBUTARIA - SUNAT"
+    },
+    {
+      "id": "2026-12-13T10:24:38-05:00-correo_individual-IG Networks",
+      "tipo": "correo_individual",
+      "fecha_hora": "2026-12-13T10:24:38-05:00",
+      "cantidad": 1,
+      "asunto": "MONITOREO | STATUS: SERVICE DOWN | IG NETWORKS - DBA - S397297",
+      "detalle": "Correo enviado",
+      "referencia": "IG Networks"
+    },
+    {
+      "id": "2026-12-13T10:36:07-05:00-correo_individual-SPSA",
+      "tipo": "correo_individual",
+      "fecha_hora": "2026-12-13T10:36:07-05:00",
+      "cantidad": 1,
+      "asunto": "MONITOREO | STATUS: SERVICE DOWN | SPSA - DBA - S414155 - MASS_NICOLINI_2",
+      "detalle": "Correo enviado",
+      "referencia": "SPSA"
+    },
+    {
+      "id": "2026-12-13T10:36:36-05:00-whatsapp-SPSA",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-13T10:36:36-05:00",
+      "cantidad": 1,
+      "asunto": "Jhonny Llanos",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "SPSA"
+    },
+    {
+      "id": "2026-12-13T10:36:51-05:00-whatsapp-SPSA",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-13T10:36:51-05:00",
+      "cantidad": 1,
+      "asunto": "Daniel Llanos",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "SPSA"
+    },
+    {
+      "id": "2026-12-13T10:37:07-05:00-whatsapp-SPSA",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-13T10:37:07-05:00",
+      "cantidad": 1,
+      "asunto": "+51 919 545 412",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "SPSA"
+    },
+    {
+      "id": "2026-12-13T11:03:08-05:00-correo_individual-OPTICAL NETWORKS",
+      "tipo": "correo_individual",
+      "fecha_hora": "2026-12-13T11:03:08-05:00",
+      "cantidad": 1,
+      "asunto": "MONITOREO | STATUS: SERVICE DOWN | OPTICAL NETWORKS - DBA - S429225-S429226",
+      "detalle": "Correo enviado",
+      "referencia": "OPTICAL NETWORKS"
+    },
+    {
+      "id": "2026-12-13T11:03:39-05:00-whatsapp-OPTICAL NETWORKS",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-13T11:03:39-05:00",
+      "cantidad": 1,
+      "asunto": "+51 981 116 382",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "OPTICAL NETWORKS"
+    },
+    {
+      "id": "2026-12-13T11:03:53-05:00-whatsapp-OPTICAL NETWORKS",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-13T11:03:53-05:00",
+      "cantidad": 1,
+      "asunto": "+51 955 479 767",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "OPTICAL NETWORKS"
+    },
+    {
+      "id": "2026-12-13T11:04:08-05:00-whatsapp-OPTICAL NETWORKS",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-13T11:04:08-05:00",
+      "cantidad": 1,
+      "asunto": "+51 936 113 959",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "OPTICAL NETWORKS"
+    },
+    {
+      "id": "2026-12-13T11:04:22-05:00-whatsapp-OPTICAL NETWORKS",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-13T11:04:22-05:00",
+      "cantidad": 1,
+      "asunto": "+51 960 181 633",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "OPTICAL NETWORKS"
+    },
+    {
+      "id": "2026-12-13T13:24:49-05:00-correo_individual-MINISTERIO DE TRANSPORTES Y COMUNICACION",
+      "tipo": "correo_individual",
+      "fecha_hora": "2026-12-13T13:24:49-05:00",
+      "cantidad": 1,
+      "asunto": "MONITOREO | STATUS: SERVICE DOWN | MTC - DBA - S465658 - ECER CHICLAYO",
+      "detalle": "Correo enviado",
+      "referencia": "MINISTERIO DE TRANSPORTES Y COMUNICACION"
+    },
+    {
+      "id": "2026-12-13T13:25:14-05:00-whatsapp-MINISTERIO DE TRANSPORTES Y COMUNICACION",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-13T13:25:14-05:00",
+      "cantidad": 1,
+      "asunto": "@cibertics.pe",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "MINISTERIO DE TRANSPORTES Y COMUNICACION"
+    },
+    {
+      "id": "2026-12-13T13:25:28-05:00-whatsapp-MINISTERIO DE TRANSPORTES Y COMUNICACION",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-13T13:25:28-05:00",
+      "cantidad": 1,
+      "asunto": "+51 975 463 188",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "MINISTERIO DE TRANSPORTES Y COMUNICACION"
+    },
+    {
+      "id": "2026-12-13T14:07:27-05:00-correo_individual-MINISTERIO DE TRANSPORTES Y COMUNICACION",
+      "tipo": "correo_individual",
+      "fecha_hora": "2026-12-13T14:07:27-05:00",
+      "cantidad": 1,
+      "asunto": "MONITOREO | STATUS: SERVICE DOWN | MTC - DBA - S465679 - LEONCIO PRADO CHILCA",
+      "detalle": "Correo enviado",
+      "referencia": "MINISTERIO DE TRANSPORTES Y COMUNICACION"
+    },
+    {
+      "id": "2026-12-13T14:07:57-05:00-whatsapp-MINISTERIO DE TRANSPORTES Y COMUNICACION",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-13T14:07:57-05:00",
+      "cantidad": 1,
+      "asunto": "@cibertics.pe",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "MINISTERIO DE TRANSPORTES Y COMUNICACION"
+    },
+    {
+      "id": "2026-12-13T14:08:11-05:00-whatsapp-MINISTERIO DE TRANSPORTES Y COMUNICACION",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-13T14:08:11-05:00",
+      "cantidad": 1,
+      "asunto": "+51 975 463 188",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "MINISTERIO DE TRANSPORTES Y COMUNICACION"
+    },
+    {
+      "id": "2026-12-13T14:20:01-05:00-correo_individual-COMPARTAMOS",
+      "tipo": "correo_individual",
+      "fecha_hora": "2026-12-13T14:20:01-05:00",
+      "cantidad": 1,
+      "asunto": "MONITOREO | STATUS: SERVICE DOWN | OIT_S487578_COMPARTAMOS_FINANCIERA_DBI_FO_10M",
+      "detalle": "Correo enviado",
+      "referencia": "COMPARTAMOS"
+    },
+    {
+      "id": "2026-12-13T14:20:29-05:00-whatsapp-COMPARTAMOS",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-13T14:20:29-05:00",
+      "cantidad": 1,
+      "asunto": "+51 922 897 744",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "COMPARTAMOS"
+    },
+    {
+      "id": "2026-12-13T14:20:44-05:00-whatsapp-COMPARTAMOS",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-13T14:20:44-05:00",
+      "cantidad": 1,
+      "asunto": "@eshuanm",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "COMPARTAMOS"
+    },
+    {
+      "id": "2026-12-13T14:20:59-05:00-whatsapp-COMPARTAMOS",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-13T14:20:59-05:00",
+      "cantidad": 1,
+      "asunto": "+51 985 047 429",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "COMPARTAMOS"
+    },
+    {
+      "id": "2026-12-13T14:21:13-05:00-whatsapp-COMPARTAMOS",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-13T14:21:13-05:00",
+      "cantidad": 1,
+      "asunto": "+51 944 656 115",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "COMPARTAMOS"
+    },
+    {
+      "id": "2026-12-13T14:21:28-05:00-whatsapp-COMPARTAMOS",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-13T14:21:28-05:00",
+      "cantidad": 1,
+      "asunto": "+51 986 653 901",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "COMPARTAMOS"
+    },
+    {
+      "id": "2026-12-13T14:23:51-05:00-correo_masiva-COMPARTAMOS",
+      "tipo": "correo_masiva",
+      "fecha_hora": "2026-12-13T14:23:51-05:00",
+      "cantidad": 1,
+      "asunto": "MONITOREO | STATUS: SERVICE DOWN | COMPARTAMOS - DBA - S487513",
+      "detalle": "Correo enviado",
+      "referencia": "COMPARTAMOS"
+    },
+    {
+      "id": "2026-12-13T14:24:53-05:00-correo_masiva-COMPARTAMOS",
+      "tipo": "correo_masiva",
+      "fecha_hora": "2026-12-13T14:24:53-05:00",
+      "cantidad": 1,
+      "asunto": "MONITOREO | STATUS: SERVICE DOWN | S487577 COMPARTAMOS - LAMBAYEQUE",
+      "detalle": "Correo enviado",
+      "referencia": "COMPARTAMOS"
+    },
+    {
+      "id": "2026-12-13T14:25:55-05:00-correo_masiva-COMPARTAMOS",
+      "tipo": "correo_masiva",
+      "fecha_hora": "2026-12-13T14:25:55-05:00",
+      "cantidad": 1,
+      "asunto": "MONITOREO | STATUS: SERVICE DOWN | COMPARTAMOS - DBI - S487512",
+      "detalle": "Correo enviado",
+      "referencia": "COMPARTAMOS"
+    },
+    {
+      "id": "2026-12-13T16:04:30-05:00-masiva-masivo",
+      "tipo": "masiva",
+      "fecha_hora": "2026-12-13T16:04:30-05:00",
+      "cantidad": 1,
+      "asunto": "COMPARTAMOS - DBA - S487513\nS487577 COMPARTAMOS - LAMBAYEQUE\nCOMPARTAMOS - DBI - S487512\n",
+      "detalle": "Evento masivo enviado por WhatsApp",
+      "referencia": "masivo"
+    },
+    {
+      "id": "2026-12-13T16:04:54-05:00-whatsapp-COMPARTAMOS",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-13T16:04:54-05:00",
+      "cantidad": 1,
+      "asunto": "+51 922 897 744",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "COMPARTAMOS"
+    },
+    {
+      "id": "2026-12-13T16:05:07-05:00-whatsapp-COMPARTAMOS",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-13T16:05:07-05:00",
+      "cantidad": 1,
+      "asunto": "@eshuanm",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "COMPARTAMOS"
+    },
+    {
+      "id": "2026-12-13T16:05:19-05:00-whatsapp-COMPARTAMOS",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-13T16:05:19-05:00",
+      "cantidad": 1,
+      "asunto": "+51 985 047 429",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "COMPARTAMOS"
+    },
+    {
+      "id": "2026-12-13T16:05:31-05:00-whatsapp-COMPARTAMOS",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-13T16:05:31-05:00",
+      "cantidad": 1,
+      "asunto": "+51 944 656 115",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "COMPARTAMOS"
+    },
+    {
+      "id": "2026-12-13T16:05:43-05:00-whatsapp-COMPARTAMOS",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-13T16:05:43-05:00",
+      "cantidad": 1,
+      "asunto": "+51 986 653 901",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "COMPARTAMOS"
+    },
+    {
+      "id": "2026-12-13T16:06:18-05:00-whatsapp-COMPARTAMOS",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-13T16:06:18-05:00",
+      "cantidad": 1,
+      "asunto": "+51 922 897 744",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "COMPARTAMOS"
+    },
+    {
+      "id": "2026-12-13T16:06:31-05:00-whatsapp-COMPARTAMOS",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-13T16:06:31-05:00",
+      "cantidad": 1,
+      "asunto": "@eshuanm",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "COMPARTAMOS"
+    },
+    {
+      "id": "2026-12-13T16:06:44-05:00-whatsapp-COMPARTAMOS",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-13T16:06:44-05:00",
+      "cantidad": 1,
+      "asunto": "+51 985 047 429",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "COMPARTAMOS"
+    },
+    {
+      "id": "2026-12-13T16:06:56-05:00-whatsapp-COMPARTAMOS",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-13T16:06:56-05:00",
+      "cantidad": 1,
+      "asunto": "+51 944 656 115",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "COMPARTAMOS"
+    },
+    {
+      "id": "2026-12-13T16:07:08-05:00-whatsapp-COMPARTAMOS",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-13T16:07:08-05:00",
+      "cantidad": 1,
+      "asunto": "+51 986 653 901",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "COMPARTAMOS"
+    },
+    {
+      "id": "2026-12-13T16:07:36-05:00-whatsapp-COMPARTAMOS",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-13T16:07:36-05:00",
+      "cantidad": 1,
+      "asunto": "+51 922 897 744",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "COMPARTAMOS"
+    },
+    {
+      "id": "2026-12-13T16:07:49-05:00-whatsapp-COMPARTAMOS",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-13T16:07:49-05:00",
+      "cantidad": 1,
+      "asunto": "@eshuanm",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "COMPARTAMOS"
+    },
+    {
+      "id": "2026-12-13T16:08:01-05:00-whatsapp-COMPARTAMOS",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-13T16:08:01-05:00",
+      "cantidad": 1,
+      "asunto": "+51 985 047 429",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "COMPARTAMOS"
+    },
+    {
+      "id": "2026-12-13T16:08:12-05:00-whatsapp-COMPARTAMOS",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-13T16:08:12-05:00",
+      "cantidad": 1,
+      "asunto": "+51 944 656 115",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "COMPARTAMOS"
+    },
+    {
+      "id": "2026-12-13T16:08:25-05:00-whatsapp-COMPARTAMOS",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-13T16:08:25-05:00",
+      "cantidad": 1,
+      "asunto": "+51 986 653 901",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "COMPARTAMOS"
+    },
+    {
+      "id": "2026-12-13T16:40:16-05:00-correo_individual-COMPAÑIA HARD DISCOUNT S.A.C.",
+      "tipo": "correo_individual",
+      "fecha_hora": "2026-12-13T16:40:16-05:00",
+      "cantidad": 1,
+      "asunto": "MONITOREO | STATUS: SERVICE DOWN | COMPANIA HARD DISCOUNT S.A.C. - DBA - S487657",
+      "detalle": "Correo enviado",
+      "referencia": "COMPAÑIA HARD DISCOUNT S.A.C."
+    },
+    {
+      "id": "2026-12-13T16:40:47-05:00-whatsapp-COMPAÑIA HARD DISCOUNT S.A.C.",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-13T16:40:47-05:00",
+      "cantidad": 1,
+      "asunto": "Jhonny Llanos",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "COMPAÑIA HARD DISCOUNT S.A.C."
+    },
+    {
+      "id": "2026-12-13T16:41:02-05:00-whatsapp-COMPAÑIA HARD DISCOUNT S.A.C.",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-13T16:41:02-05:00",
+      "cantidad": 1,
+      "asunto": "Daniel Llanos",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "COMPAÑIA HARD DISCOUNT S.A.C."
+    },
+    {
+      "id": "2026-12-13T16:41:17-05:00-whatsapp-COMPAÑIA HARD DISCOUNT S.A.C.",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-13T16:41:17-05:00",
+      "cantidad": 1,
+      "asunto": "+51 919 545 412",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "COMPAÑIA HARD DISCOUNT S.A.C."
+    },
+    {
+      "id": "2026-12-13T19:57:57-05:00-correo_individual-SPSA",
+      "tipo": "correo_individual",
+      "fecha_hora": "2026-12-13T19:57:57-05:00",
+      "cantidad": 1,
+      "asunto": "MONITOREO | STATUS: SERVICE DOWN | SPSA - DBA - S414026 - MASS_CHAVIN_3_SA",
+      "detalle": "Correo enviado",
+      "referencia": "SPSA"
+    },
+    {
+      "id": "2026-12-13T19:58:27-05:00-whatsapp-SPSA",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-13T19:58:27-05:00",
+      "cantidad": 1,
+      "asunto": "Jhonny Llanos",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "SPSA"
+    },
+    {
+      "id": "2026-12-13T19:58:41-05:00-whatsapp-SPSA",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-13T19:58:41-05:00",
+      "cantidad": 1,
+      "asunto": "Daniel Llanos",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "SPSA"
+    },
+    {
+      "id": "2026-12-13T19:58:56-05:00-whatsapp-SPSA",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-13T19:58:56-05:00",
+      "cantidad": 1,
+      "asunto": "+51 919 545 412",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "SPSA"
+    },
+    {
+      "id": "2026-12-13T21:46:58-05:00-correo_individual-LA TINKA S.A.",
+      "tipo": "correo_individual",
+      "fecha_hora": "2026-12-13T21:46:58-05:00",
+      "cantidad": 1,
+      "asunto": "MONITOREO | STATUS: SERVICE DOWN | LA TINKA - DBI - S391728 - SAN JUAN DE LURIGANCHO",
+      "detalle": "Correo enviado",
+      "referencia": "LA TINKA S.A."
+    },
+    {
+      "id": "2026-12-13T21:47:44-05:00-whatsapp-LA TINKA S.A.",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-13T21:47:44-05:00",
+      "cantidad": 1,
+      "asunto": "+51 926 914 797",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "LA TINKA S.A."
+    },
+    {
+      "id": "2026-12-13T22:47:05-05:00-correo_individual-COMPAÑIA HARD DISCOUNT S.A.C.",
+      "tipo": "correo_individual",
+      "fecha_hora": "2026-12-13T22:47:05-05:00",
+      "cantidad": 1,
+      "asunto": "MONITOREO | STATUS: SERVICE DOWN | DBA S449550 - COMPANIA HARD DISCOUNT S.A.C.",
+      "detalle": "Correo enviado",
+      "referencia": "COMPAÑIA HARD DISCOUNT S.A.C."
+    },
+    {
+      "id": "2026-12-13T22:47:30-05:00-whatsapp-COMPAÑIA HARD DISCOUNT S.A.C.",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-13T22:47:30-05:00",
+      "cantidad": 1,
+      "asunto": "Jhonny Llanos",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "COMPAÑIA HARD DISCOUNT S.A.C."
+    },
+    {
+      "id": "2026-12-13T22:47:43-05:00-whatsapp-COMPAÑIA HARD DISCOUNT S.A.C.",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-13T22:47:43-05:00",
+      "cantidad": 1,
+      "asunto": "Daniel Llanos",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "COMPAÑIA HARD DISCOUNT S.A.C."
+    },
+    {
+      "id": "2026-12-13T22:47:56-05:00-whatsapp-COMPAÑIA HARD DISCOUNT S.A.C.",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-13T22:47:56-05:00",
+      "cantidad": 1,
+      "asunto": "+51 919 545 412",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "COMPAÑIA HARD DISCOUNT S.A.C."
+    },
+    {
+      "id": "2026-12-13T23:55:44-05:00-correo_individual-UNIVERSIDAD CESAR VALLEJO UCV",
+      "tipo": "correo_individual",
+      "fecha_hora": "2026-12-13T23:55:44-05:00",
+      "cantidad": 1,
+      "asunto": "MONITOREO | STATUS: SERVICE DOWN | S486044-UCV-Lima Centro",
+      "detalle": "Correo enviado",
+      "referencia": "UNIVERSIDAD CESAR VALLEJO UCV"
+    },
+    {
+      "id": "2026-12-13T23:56:08-05:00-whatsapp-UNIVERSIDAD CESAR VALLEJO UCV",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-13T23:56:08-05:00",
+      "cantidad": 1,
+      "asunto": "@emerscroll",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "UNIVERSIDAD CESAR VALLEJO UCV"
+    },
+    {
+      "id": "2026-12-14T13:51:59-05:00-correo_individual-COMPAÑIA HARD DISCOUNT S.A.C.",
+      "tipo": "correo_individual",
+      "fecha_hora": "2026-12-14T13:51:59-05:00",
+      "cantidad": 1,
+      "asunto": "MONITOREO | STATUS: SERVICE DOWN | COMPANIA HARD DISCOUNT S.A.C. - DBA - S487657",
+      "detalle": "Correo enviado",
+      "referencia": "COMPAÑIA HARD DISCOUNT S.A.C."
     }
   ]
 }
